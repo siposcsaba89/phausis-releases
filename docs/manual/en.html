@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phausis RAW: user manual</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<nav aria-label="Contents">
+<div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" aria-hidden="true"><defs><clipPath id="letter"><path d="M192 0H704A192 192 0 0 1 896 192V576A192 192 0 0 1 704 768H384V1024H192A64 64 0 0 1 128 960V64A64 64 0 0 1 192 0Z"/></clipPath></defs><g clip-path="url(#letter)"><rect x="620" width="276" height="276" fill="#e84c68"/><rect x="620" y="492" width="276" height="276" fill="#27ae86"/><rect x="620" y="256" width="276" height="256" fill="#f3b955"/><rect x="364" width="276" height="276" fill="#b96cf0"/><rect x="364" y="492" width="276" height="276" fill="#4cc6e6"/><rect x="128" width="256" height="1024" fill="#5260ea"/><rect x="384" y="256" width="256" height="256" fill="#ffffff"/></g></svg> Phausis</div>
+<ol>
+<li><a href="#start">First steps</a></li>
+<li><a href="#safe">Your photos are safe</a></li>
+<li><a href="#gallery">Finding and sorting photos</a></li>
+<li><a href="#import">Importing from a camera or card</a></li>
+<li><a href="#develop">Developing a photo</a></li>
+<li><a href="#export">Exporting</a></li>
+<li><a href="#screen">Colours on the screen</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#tablet">On an Android tablet</a></li>
+<li><a href="#linux">On Linux</a></li>
+<li><a href="#ai">AI programs</a></li>
+<li><a href="#keys">Keys</a></li>
+<li><a href="#cameras">Which cameras work</a></li>
+<li><a href="#help">When something doesn’t work</a></li>
+<li><a href="#credits">Photos in this manual</a></li>
+</ol>
+<p class="language"><a href="hu.html" lang="hu" hreflang="hu">Magyarul</a></p>
+</nav>
+
+<main>
+<h1>Phausis RAW user manual</h1>
+<p class="lead">Phausis RAW develops the raw photos of your camera and keeps them in order. This manual shows where to start and which steps are worth knowing.</p>
+<p class="note">This is a <b>beta version</b>. It has been tried on few computers and with few cameras, so expect mistakes. Keep a second copy of important photos, as you should with any program. If something goes wrong, <a href="#report">please tell me</a>.</p>
+
+<h2 id="start">First steps</h2>
+<p>Five minutes are enough for the first finished photo.</p>
+<ol>
+<li><b>Open a folder.</b> Click the folder button at the top right, press <kbd>Ctrl+O</kbd>, or drop a folder onto the window. Its subfolders are tiles above the photos: a double-click opens one.</li>
+<li><b>Look around.</b> One click selects a photo and shows its data on the right. A double-click opens it for editing.</li>
+<li><b>Try these sliders,</b> in this order: <b>Exposure</b> for the overall brightness, <b>Highlights</b> to the left when the sky is too bright, <b>Shadows</b> to the right when dark parts hide too much, <b>Temperature</b> when the photo looks too blue or too yellow, and <b>Vibrance</b> for stronger colours.</li>
+<li><b>Compare.</b> Press <kbd>Y</kbd> to see the photo before your edits, and again to return. A double-click on a slider sets it back.</li>
+<li><b>Export.</b> Press <kbd>Ctrl+E</kbd> and choose <b>Export</b>. The finished JPEG is in the subfolder “Export” next to the photo.</li>
+</ol>
+<p>You don’t have to save anything. With <b>Gallery</b> at the top, or <kbd>G</kbd>, you go back to all photos.</p>
+
+<figure>
+<div class="picture">
+<img src="pictures/en/gallery.jpg" width="1600" height="1000" alt="The gallery: folders on the left, photos in the middle, the data of the selected photo on the right">
+<i style="left:74.8%;top:6.9%">1</i><i style="left:12.6%;top:9.5%">2</i><i style="left:59.1%;top:18%">3</i><i style="left:39.8%;top:12.9%">4</i><i style="left:97%;top:10.3%">5</i><i style="left:33%;top:97.6%">6</i><i style="left:71.4%;top:6.9%">7</i><i style="left:87.4%;top:6.9%">8</i>
+</div>
+<ol class="legend">
+<li>Open a folder</li>
+<li>Your folders</li>
+<li>The selected photo</li>
+<li>Filter by stars, flags and more</li>
+<li>Stars, flag and data of the photo</li>
+<li>Order of the photos</li>
+<li>Import from a camera or card</li>
+<li>Help: this manual (<kbd>F1</kbd>) and the <a href="#report">problem report</a></li>
+</ol>
+</figure>
+
+<figure>
+<div class="picture">
+<img src="pictures/en/editor.jpg" width="1600" height="1000" alt="The editor: the photo on the left, the panel with the settings on the right">
+<i style="left:75%;top:10%">1</i><i style="left:75%;top:25.6%">2</i><i style="left:75%;top:36.6%">3</i><i style="left:75%;top:57.6%">4</i><i style="left:38.6%;top:90%">5</i><i style="left:58.4%;top:90%">6</i><i style="left:58.3%;top:6.9%">7</i><i style="left:79.6%;top:6.9%">8</i>
+</div>
+<ol class="legend">
+<li>Histogram: dark parts on the left, bright ones on the right</li>
+<li>Adjust, crop, or remove spots</li>
+<li>White balance</li>
+<li>Light: exposure, highlights, shadows and more</li>
+<li>Stars and flags</li>
+<li>Compare with the photo before the edits</li>
+<li>Undo and redo</li>
+<li>Export</li>
+</ol>
+</figure>
+
+<h2 id="safe">Your photos are safe</h2>
+<p><b>Phausis never changes the raw file.</b> It writes down only what you have set, and calculates the picture from it each time. So you can return to the original at any time, even years later.</p>
+<p>Your edits are saved by themselves, in a small file next to the photo. For <code>IMG_1234.CR2</code> it is <code>IMG_1234.CR2.phausis.json</code>. It also holds the stars, the flag and all steps, so undo still works after a restart.</p>
+<ul>
+<li><b>Backup:</b> copy the whole folder of photos, including the files that end in <code>.phausis.json</code>. For your presets and the rest, see <a href="#backup">below</a>.</li>
+<li><b>Moving and renaming:</b> do it in Phausis. Then the edits and the camera’s JPEG go along. In another program you would have to take the <code>.phausis.json</code> file with the photo yourself.</li>
+<li><b>Folders that can’t be written to,</b> such as a locked card: the edits are kept in the folder <code>edits</code> of <a href="#places">the settings</a> instead.</li>
+</ul>
+<p>Updating Phausis leaves your photos, edits and settings alone. Uninstalling does too, but on Windows it asks at the end whether to delete the settings, logs and caches as well. On Linux, <code>uninstall.sh --purge</code> does that. Photos, edits, presets and looks always stay.</p>
+<h3 id="backup">Backing up presets, looks and settings</h3>
+<p>Open the settings and choose a folder at <b>Back up my work</b>. Phausis writes one file there, such as <code>Phausis-backup-2026-12-29.zip</code>, with your presets, the learned looks, the list of imported photos, the settings and the edits it could not keep beside the photos. Do this before you change computers or remove the app from a tablet, and keep the file somewhere else.</p>
+<p><b>Restore a backup</b> adds what is missing and never replaces what you have: a preset with the same name but other settings comes in as <i>Name (2)</i>. The settings come only if you turn that on. Edits beside your photos are not in the file, because they travel with the photos. The other edits are found again only when the photos have the same folder and name as before.</p>
+
+<h2 id="gallery">Finding and sorting photos</h2>
+<h3>Folders</h3>
+<p>The folders of your computer are on the left (<kbd>Ctrl+B</kbd> hides and shows them). Right-click a folder to add it to the favourites or to create a new one inside.</p>
+<p>The gallery shows the photos of one folder, and its subfolders as tiles above them. Double-click a tile to open it, and press <kbd>Backspace</kbd> to go back to the folder around it. The arrow keys go from the tiles to the photos and back, and <kbd>Enter</kbd> opens a tile too. The small pictures on a tile are of photos that Phausis has shown before.</p>
+<p><b>Show all photos inside</b> above the photos adds those of all subfolders until you open another folder. Each photo then also tells its folder. In a large folder this can take a while: the line above the photos says how far it is, and <b>Stop</b> ends it. What was found stays, and <b>Read again</b> starts once more. If you always want to see the photos of subfolders, switch on <b>Include subfolders</b> below the folders. That switch does not count for a whole drive. Hidden folders are left out, unless you open one yourself.</p>
+<h3>Stars and flags</h3>
+<p>Press <kbd>1</kbd> to <kbd>5</kbd> to give a photo stars, <kbd>0</kbd> to take them away, <kbd>P</kbd> to flag it as a pick and <kbd>X</kbd> to reject it. <kbd>U</kbd> removes the flag. Rejecting deletes nothing. Phausis also shows the stars that programs such as Lightroom or darktable have saved in an <code>.xmp</code> file next to the photo, until you edit or mark the photo here, and it never changes those files.</p>
+<p class="tip">After an outing, go through the photos once with the arrow keys and use only <kbd>P</kbd> and <kbd>X</kbd>. Then show only the picks and start editing there.</p>
+<h3>One photo large</h3>
+<p>Press <kbd>Space</kbd> to see the selected photo over the whole window, or point at it and click the button with the two arrows. The arrow keys go to the other photos, and stars and flags work with the same keys as in the gallery or with a click in the bar below. The bar shows the place among the photos, the name and the folder. <kbd>I</kbd> adds the date, the exposure, the camera and the lens. Above it is a filmstrip with the photos around this one: click one to go there, or hide it with <kbd>F</kbd>. The mouse wheel scrolls it without changing the large photo, and the slider in the bar sets its size. The photos stay in their places meanwhile, also when one no longer fits the filter. <b>Gallery</b> at the top left, <kbd>Space</kbd> or <kbd>Esc</kbd> leads back, <kbd>Enter</kbd> opens the photo for editing.</p>
+<p>You see the picture that the camera has stored in the photo. It can differ a little from the one in the editor. A photo that you have edited appears with your edits and has a small pencil beside its name. While Phausis calculates it, you see a small preview, and a sign says so.</p>
+<p>To judge the sharpness, click the photo or press <kbd>Z</kbd> to see it at 100%, and drag it to move. The wheel zooms in steps. To see one part as large as possible, hold <kbd>Shift</kbd> and drag a frame around it. <kbd>Esc</kbd> cancels the frame. The place stays when you go to the next photo, so you can compare similar photos. A small map in the corner shows which part you see. Click or drag in it to go somewhere else, or hide it with <kbd>M</kbd>. If the camera has stored only a small picture, Phausis calculates the sharp one, and the colours can change a little. The button with the arrow and the line makes Phausis go to the next photo as soon as you give stars or a flag.</p>
+<p>A right click on the photo opens the same menu as in the gallery. Everything you do here, such as renaming, exporting or pasting settings, is done to the shown photo only, even if others are selected in the gallery. After <kbd>Delete</kbd> you see the next photo. Point at the top edge to see the buttons that minimize, maximize and close the window.</p>
+<figure><img src="pictures/en/large.jpg" width="1600" height="1000" alt="One photo over the whole window, with the filmstrip and the bar below"></figure>
+<h3>Filter and search</h3>
+<p>The row above the photos filters by stars, flag and edits. Under <b>More</b> you find camera, lens, ISO, date and file type. <b>All photos</b> searches all folders that you have opened in Phausis, not only the present one. To add your whole collection, open its folder once and choose <b>Show all photos inside</b>. <kbd>Ctrl+F</kbd> searches in file names.</p>
+<h3>The sharpest of a series</h3>
+<p>Choose <b>Sharpness</b> under <b>Sort by</b>, and click <b>Calculate</b>. This helps to find the best one of several similar photos. It is only an order, not a judgement: a photo of fog comes behind one of leaves even when it is in focus.</p>
+<h3>Several photos at once</h3>
+<p>Select photos with <kbd>Ctrl</kbd>+click, a range with <kbd>Shift</kbd>+click, or all with <b>Select all</b> above the photos or <kbd>Ctrl+A</kbd>. Stars, flags, presets, export, renaming, moving and deleting then apply to all of them.</p>
+<p>You can also draw a frame with the mouse: press the button on an empty place between the photos and drag. Every photo that the frame touches is selected. Hold <kbd>Ctrl</kbd> or <kbd>Shift</kbd> when you start, and the photos selected before stay selected. Near the upper or lower edge the gallery scrolls by itself. <kbd>Esc</kbd> brings the old selection back.</p>
+<p>When the photos are sorted by <b>Time</b>, every day has a heading. Click it to select all photos of that day. <kbd>Ctrl</kbd>+click adds them to those already selected.</p>
+<figure><img src="pictures/en/selection.jpg" alt="The bar below the photos while three are selected" width="959" height="51"><figcaption>While several photos are selected, the bar below shows what you can do: copy settings, paste them, apply a preset, export, and end the selection.</figcaption></figure>
+<h3>Bursts as groups</h3>
+<p>Photos taken quickly one after the other fill the gallery. Switch on <b>Group bursts</b> above the photos, and Phausis shows each burst as one photo with the number of its photos. It works when the photos are sorted by <b>Time</b>, and it takes at least three photos of one camera with at most one second from one to the next. You can choose a longer pause in the settings.</p>
+<p>Press <kbd>B</kbd> or click the number to open a group, and press <kbd>B</kbd> again to close it. On top of a closed group is a photo flagged as a pick, or else the one with the most stars. So open the group, go through it with the arrow keys, flag the best one and close it. If Phausis has put photos together that do not belong together, right-click them and choose <b>Do not group these</b>. That lasts until you open another folder.</p>
+<p><b>Find the sharpest</b> in the same menu calculates the sharpness of the photos in the group and marks the sharpest one. Take it as a hint: a sharp background can count more than a face that is out of focus.</p>
+<p>With a closed group, pasting or resetting settings, presets and exporting apply to <b>all photos</b> of it. The bar below tells how many there are. Stars, flags, renaming, moving and deleting apply <b>only to the photo on top</b>. To do that with all photos, open the group and click its number.</p>
+<h3>Two photos side by side</h3>
+<p>To find the better one of two similar photos, select both and press <kbd>C</kbd>, or right-click and choose <b>Show side by side</b>. The active photo has an orange frame. Choose it with <kbd>←</kbd> and <kbd>→</kbd> or with a click. Stars and flags are always for the active photo.</p>
+<p>A click on the active photo or <kbd>Z</kbd> shows both at 100%. The wheel, dragging and a frame drawn with <kbd>Shift</kbd> move both together, so you always see the same place in both. The small map over the active photo moves both too, and <kbd>M</kbd> hides it.</p>
+<p>It also works with more photos: select them, or press <kbd>C</kbd> on one photo of a group. You see two of them, and <kbd>↑</kbd> and <kbd>↓</kbd> bring another one to the place of the active photo, while the other stays. So keep the best one on one side and go through the rest on the other. <kbd>Delete</kbd> only takes the active photo out of this view. <b>The file stays where it is.</b></p>
+<p><kbd>Esc</kbd> or <kbd>C</kbd> leads back, and the active photo is selected there. <kbd>Enter</kbd> opens it for editing. Renaming, moving, deleting, exporting, pasting settings and undoing are not possible while photos are side by side.</p>
+<h3>Renaming, moving and deleting</h3>
+<p>Right-click the selected photos:</p>
+<ul>
+<li><b>Rename…</b> (<kbd>F2</kbd>) gives several photos names made of the date, a place and a number. <kbd>Ctrl+Z</kbd> takes it back until you close Phausis.</li>
+<li><b>Move to folder…</b> takes the edits and the camera’s JPEG along. When the folder is on another drive, the originals are deleted only after the copies have been checked. Moving can’t be undone, but you can move the photos back.</li>
+<li><b>Move to recycle bin…</b> (<kbd>Delete</kbd>) always asks first. You can restore everything from the recycle bin. Where there is none, as on most cards, the photo stays.</li>
+</ul>
+<h3>Tidying the camera’s JPEGs</h3>
+<p>If your camera saves a JPEG with every raw photo, right-click the folder and choose <b>Tidy camera JPEGs…</b> in the menu. They move into a subfolder “JPEG”. When it isn’t sure that a JPEG belongs to a raw photo, it stays where it is. JPEGs without a raw photo can be viewed, rated and moved, but not edited.</p>
+
+<h2 id="import">Importing from a camera or card</h2>
+<ol>
+<li>Switch on the camera and connect it with the cable, or put in the card. Wi-Fi in the camera must be off.</li>
+<li>Click the import button at the top, or press <kbd>Ctrl+I</kbd>.</li>
+<li>Under <b>To</b>, choose the folder with all your photos. Each day gets its own folder in it, for example <code>2020/2020_08_01</code>.</li>
+<li>Remove the tick of days you don’t want. Click the arrow of a day to see its photos and untick single ones.</li>
+<li>Click <b>Import</b>. Afterwards the gallery shows the new photos, those of several days together. To work meanwhile, choose <b>Continue in background</b>: the button at the top shows how far it is, and at the end a message offers to show the new photos.</li>
+</ol>
+<figure><img src="pictures/en/import.jpg" width="1125" height="920" alt="The import window with the photos of one day, two of them without a tick"><figcaption>Two photos of this day have no tick and stay in the camera.</figcaption></figure>
+<h3>What counts as already imported</h3>
+<p>Phausis offers only what is new. It remembers each file it has copied by name, size and time. So a photo that you have imported and then moved or deleted isn’t offered again. It also skips files that are already in the folder of their day.</p>
+<p>Have you lost photos that are still in the camera or on the card? Switch on <b>Offer photos again that are no longer in the folder</b> and tick the days or photos you miss. Photos you moved or renamed appear there too.</p>
+<p>If you copied your photos in another way until now, click <b>Read my photos</b> once. Phausis then looks through your folder and knows which photos you have. With <b>Mark as imported</b>, photos you don’t want at all are no longer offered.</p>
+<h3>Before you format the card</h3>
+<p>Each copy is read again and compared with what came from the camera, and nothing in the camera or on the card is changed or deleted. Nevertheless, <b>look at the imported photos before you format a card</b>, and check the number of files: videos are copied only when you switch it on, and other files never.</p>
+<p>The file names and the date a photo was taken stay the same. Only in a folder that you have chosen on Android does the “modified” date of the file become the day of copying.</p>
+<p class="note">The import is new in this beta and has been tried with one real camera, a Canon EOS 77D on Linux. Other cameras and cards were only simulated. Keep the card until you have seen your photos on the computer.</p>
+
+<h2 id="develop">Developing a photo</h2>
+<figure class="panel"><img src="pictures/en/panel.jpg" width="386" height="1654" alt="The panel with all sections from the profile to the details"></figure>
+<p>The panel on the right follows the usual order, so you can simply work from top to bottom. Nothing has to be used, and you can go back to a section at any time.</p>
+<p>A double-click on a slider sets it back, and a click on the number lets you type a value. A click on the name of a section folds it, and a right-click moves it up or down.</p>
+<h3>Profile</h3>
+<p>The profile decides how the colours look at the start. For <a href="#cameras">some cameras</a> there is at least one that resembles the camera’s own JPEGs. For the others it is <b>Built-in</b>.</p>
+<p>Most DNG files also have <b>Natural</b>: the same colours without the tone curve, so softer and with less contrast. Photos from the Pro mode of Samsung phones start with it.</p>
+<p class="tip">Choose the profile first, because it changes brightness and colours of the whole photo.</p>
+<h3 id="learn-look">Learning the look of your camera</h3>
+<p>Phausis can learn the colours of your camera from your own raw photos, by comparing them with the pictures the camera stored in them. The photos are only read, and nothing leaves your computer.</p>
+<ol>
+<li>Choose <b>Learn the look of this camera…</b> at the end of the profile list, or open it in the settings under <b>General</b>.</li>
+<li>Choose a folder, then the camera and the picture style. At least 3 different scenes are needed, 10 or more are better: outdoors and indoors, blue sky, green plants, people, strong colours. It does not work yet with Fujifilm X-Trans cameras or with DNG files.</li>
+<li>Click <b>Start</b>. It takes a minute or two, and you can stop it at any time.</li>
+<li>Compare the pictures and decide. The difference tells how far the look is from the camera: below 3 is good, and above 6 the look is refused.</li>
+</ol>
+<p>With <b>Use for new photos</b>, photos of this camera in this picture style start with the look if you have not edited them. Edited photos stay as they are. Under <b>My looks</b> in the settings you can stop using a look, rename or delete it, save a copy, or add one from a file.</p>
+<h3>White balance</h3>
+<p>Makes white look white. <b>Auto</b> estimates it from the photo. With <b>Pick</b> (<kbd>W</kbd>), click something that should be grey or white, such as a wall or paper.</p>
+<p class="tip">An evening photo may stay warm. If the result of <b>Auto</b> looks too cold, go back to <b>As shot</b>.</p>
+<h3>Light</h3>
+<p><b>Exposure</b> changes the whole photo. <b>Highlights</b> and <b>Shadows</b> change only the bright or the dark parts, <b>Whites</b> and <b>Blacks</b> the very ends. <b>Contrast</b> pulls bright and dark further apart. <b>Repair highlights</b> is on: it estimates the colour of small places where the camera has recorded too much light.</p>
+<p class="tip">First set the exposure for the most important part of the photo, such as a face. Then bring back the sky with <b>Highlights</b>.</p>
+<h3>Histogram and tone curve</h3>
+<p>The histogram at the top shows how much of the picture is dark (left) and bright (right). The numbers below it tell how much has lost its detail, and <b>Clipping</b> (<kbd>J</kbd>) marks these places in the photo: blue is too dark, red too bright.</p>
+<p>The <b>tone curve</b> is for finer work and is folded at the start. Click to add a point, pull it up for brighter and down for darker. The grey shape behind it shows which tones the photo has.</p>
+<p class="tip">For a bit more depth, pull a point on the left slightly down and one on the right slightly up, as in the picture.</p>
+<h3>Colour</h3>
+<p><b>Vibrance</b> strengthens mainly the pale colours and is careful with skin. <b>Saturation</b> changes all colours equally.</p>
+<p class="tip"><b>Saturation</b> at −100 gives a black-and-white photo.</p>
+<h3>Detail</h3>
+<p><b>Sharpening</b> and <b>Noise reduction</b> are already set to suit the photo and its ISO. Change them when a photo looks too soft or too grainy.</p>
+<p class="tip">Judge both at 100%: a double-click on the photo switches between 100% and the whole photo. Or hold <kbd>Shift</kbd> and drag a frame around the part that you want to see larger.</p>
+<h3>Lens</h3>
+<p><b>Colour fringes</b> removes thin coloured lines at edges, <b>Distortion</b> makes bent lines straight, and <b>Dark corners</b> brightens the corners. The data comes from the photo or from a list of lenses, and colour fringes can also be measured in the photo itself. “No data for this lens” means that nothing is corrected.</p>
+<p class="tip">You rarely need to touch this. Switch <b>Dark corners</b> off if you like the darker edge.</p>
+<h3>Crop and straighten</h3>
+<p>Press <kbd>C</kbd>, or click <b>Crop</b> above the panel. Drag the corners, choose a ratio, and straighten the photo with the slider. <kbd>Enter</kbd> applies it, <kbd>Esc</kbd> cancels. Nothing is lost: open the tool again, and the whole photo is there.</p>
+<figure><img src="pictures/en/crop.jpg" width="1600" height="1000" alt="The crop tool with a frame around a house"></figure>
+<h3>Spots</h3>
+<p>Dust on the sensor shows as small dark spots, mostly in the sky. Press <kbd>Q</kbd> and click them. Each is covered with an area beside it. The wheel changes the size of a circle, and you can drag both circles. <kbd>H</kbd> hides them.</p>
+<p class="tip">Do this at 100%, and use the small map (<kbd>M</kbd>) to move around. It is meant for small spots, not for people or cables.</p>
+<h3>Before and after</h3>
+<p><kbd>Y</kbd> shows the photo before the edits. <kbd>Shift+Y</kbd> shows both sides with a line that you can drag. The buttons for both are below the photo.</p>
+<figure><img src="pictures/en/compare.jpg" width="1600" height="1000" alt="The same landscape before the edits on the left and after them on the right"></figure>
+<h3>The same look for other photos</h3>
+<p>Press <kbd>Ctrl+C</kbd> on the finished photo, select others in the gallery and press <kbd>Ctrl+V</kbd>. Crop, turn and spots are left out. <kbd>Ctrl+Shift+V</kbd> lets you choose what is pasted.</p>
+<p>To keep a look for later, save it as a <b>preset</b>: click the bookmark at the top and choose <b>Save as preset…</b> there.</p>
+<p class="tip">Leave the white balance out of a preset, as Phausis suggests. It belongs to the light of one photo.</p>
+<h3>Undo</h3>
+<p><kbd>Ctrl+Z</kbd> takes back one step after the other, <kbd>Ctrl+Y</kbd> repeats them. <b>Reset</b> at the top removes all edits, and undo brings them back.</p>
+<p>The clock beside undo (<kbd>Ctrl+H</kbd>) lists every step of the photo, the newest first. Click one to see the photo as it was then; the list stays open, so you can try several. Steps that were undone are grey. They are lost only when you change something. The last row is the original photo. “AI” marks the steps of an AI program.</p>
+
+<h2 id="export">Exporting</h2>
+<p>To send, print or publish a photo, export it with <kbd>Ctrl+E</kbd>. In the gallery this works for all selected photos together.</p>
+<figure class="dialog"><img src="pictures/en/export.jpg" width="575" height="548" alt="The export window with folder, size, file type and quality"></figure>
+<ul>
+<li><b>Folder:</b> the files go into a subfolder “Export” next to the photo, unless you choose another one. On an Android tablet they go into “Pictures/Phausis”, and <b>Share</b> also hands them to another app.</li>
+<li><b>Size:</b> <b>Full size</b> for printing. For sending, 2048 pixels are usually enough. The number is the longest side, and small photos are never enlarged.</li>
+<li><b>File type:</b> <b>JPEG</b> for nearly everything. <b>TIFF, 16-bit</b> only when you want to go on editing in another program, because these files are very large.</li>
+<li><b>Existing files:</b> with <b>Keep</b>, a second export gets the name “IMG_1234 (2).jpg”. With <b>Replace earlier exports</b>, Phausis replaces only files that it has made itself and nobody has changed since.</li>
+</ul>
+<p>Exported photos have the colour space sRGB, which phones, browsers and photo labs expect.</p>
+
+<h2 id="screen">Colours on the screen</h2>
+<p><b>Automatic</b> asks the screen for its colours and is right for most. Choose <b>Standard (sRGB)</b> when photos look pale in Phausis, and <b>Wide colours</b> when they look too colourful, with orange-red faces. The button with the screen is at the bottom right of the gallery, and the choice affects only what you see, never the exported photo.</p>
+
+<h2 id="settings">Settings</h2>
+<p>Click the gear at the top right, or press <kbd>Ctrl+,</kbd>. Every change counts at once.</p>
+<ul>
+<li><b>General</b> has the language, the <a href="#updates">search for new versions</a>, the colours of the screen, the graphics chip if the computer has several, the order of the editor’s sections, <a href="#learn-look">the look of your camera</a> and full screen. In the layout for fingers, <b>Hold to grab</b> is there too: how long a finger rests on a slider, a point of the tone curve, the crop frame, a spot or the comparison line until it can move it finely. A finger that moves at once does not have to wait.</li>
+<li><b>Keys</b> shows what each key does. Click an action and press the key you would like. If another action already has it, Phausis tells you which one and asks before it takes it away. You can set one key or all of them back to the default.</li>
+<li><b>About</b> has the version, the licences and the photographers whose photos the camera looks were made from.</li>
+</ul>
+
+<h3 id="updates">New versions</h3>
+<p>An installed Phausis asks you once whether it may look for new versions. A copy without this setting never looks. Until you say yes, it does not look by itself. After that it reads a small file from GitHub at most once a day and tells you when there is something newer. A button opens the page of the new version in your browser, and Phausis never downloads or installs anything by itself.</p>
+<p>The request contains no photos, names or settings. GitHub sees the internet address (IP address) of your connection, as with any web page. To turn it off, switch off <b>Look for new versions</b> in the settings under <b>General</b>. <b>Check now</b> beside it looks once, also when it is switched off.</p>
+
+<h2 id="tablet">On an Android tablet</h2>
+<p class="note">Phausis for Android is a <b>beta</b>, like the rest. It has been tried on a Xiaomi Pad 8 Pro, a Galaxy S25 and a Galaxy S10e. It needs Android 12 and a graphics chip with Vulkan 1.1. It is made for tablets. It also works on phones, but there is little room on their own screen.</p>
+<p>It is the same program with the same tools, but the layout is made for fingers. When you open a folder, Android asks whether Phausis may use it. The edits are saved beside your photos there too, so begin with copies.</p>
+<ul>
+<li><b>Gallery:</b> a tap shows a photo large. Hold a finger on a photo to select it, then tap others to add them. What you can do with them is at the bottom.</li>
+<li><b>One photo large:</b> swipe over the photo to go to the next one. The filmstrip scrolls under your finger without changing the large photo, and a tap picks one. The slider above it sets its size, separately for the tablet held upright and sideways.</li>
+<li><b>Zoom:</b> use two fingers or a double tap. The button at the top shows the zoom and leads back to the whole photo.</li>
+<li><b>Edit:</b> the names of the tools are at the edge. A tap opens one, and a second tap closes it. Drag anywhere on the row of a slider to move it. A double tap sets it back.</li>
+<li><b>Back</b> always goes one step back, also with the gesture of Android.</li>
+<li><b>Export:</b> the photos go into “Pictures/Phausis”. <b>Share</b> hands them to another app.</li>
+</ul>
+<figure><img src="pictures/en/tablet_editor.jpg" width="1746" height="1166" alt="The editor on a tablet, with the names of the tools at the edge"></figure>
+<figure class="dialog"><img src="pictures/en/tablet_large.jpg" width="1166" height="1746" alt="A photo large on an upright tablet, with the filmstrip, flags and stars below it"></figure>
+<p>With a keyboard and a mouse, you can switch to the layout of the computer: in the settings under <b>General</b>, set <b>Layout</b> to <b>Computer</b>. <b>Fingers</b> brings the other one back. This also works on an external monitor, as tried with the Xiaomi Pad 8 Pro and the Galaxy S25.</p>
+<p>The app has no search for new versions. Before you remove it, <a href="#backup">back up your work</a>, because Android deletes the app’s settings and presets with it.</p>
+
+<h2 id="linux">On Linux</h2>
+<p>Phausis needs Ubuntu 24.04 or a distribution that is as new or newer, and a graphics card or chip with Vulkan 1.2. To install it, open a terminal in the folder of the downloaded file:</p>
+<p><code>sh Phausis-VERSION-linux-x64.sh</code></p>
+<p>Put the version of your file in place of VERSION. It installs Phausis for you alone, in <code>~/.local/opt/phausis</code>, and adds it to the menu of your programs. No administrator rights are needed. For a newer version, run the new file in the same way. To remove Phausis, run <code>sh ~/.local/opt/phausis/uninstall.sh</code>, with <code>--purge</code> to delete the settings, logs and caches too.</p>
+<p>A camera appears in the import when your desktop can open it, as KDE and GNOME usually do. If it doesn’t appear, put the card into a card reader.</p>
+
+<h2 id="ai">AI programs</h2>
+<p>An AI program on your computer can sort and edit your photos with Phausis if it supports MCP, a common way of connecting such programs. <b>Nothing is connected until you do it yourself,</b> and then the AI program gets only the folders that you allow. The file <code>connect-ai-programs.txt</code> in the program folder explains the steps.</p>
+<p>Close the window of Phausis before an AI program uses it: only one of them can work with your edits at a time. After that it can take up to two minutes until the window can be opened again.</p>
+
+<h2 id="keys">Keys</h2>
+<p>These are the default keys. If you have changed some, the settings show yours.</p>
+<div class="table">
+<h3>Everywhere</h3>
+<table class="keys">
+<tr data-actions="open_folder"><td><kbd>Ctrl+O</kbd></td><td>Open a folder</td></tr>
+<tr data-actions="open_photo"><td><kbd>Ctrl+Shift+O</kbd></td><td>Open a photo</td></tr>
+<tr data-actions="import"><td><kbd>Ctrl+I</kbd></td><td>Import from a camera, card or folder</td></tr>
+<tr data-actions="export"><td><kbd>Ctrl+E</kbd></td><td>Export</td></tr>
+<tr data-actions="show_gallery show_editor"><td><kbd>G</kbd> <kbd>E</kbd></td><td>Gallery, editor</td></tr>
+<tr data-actions="undo redo"><td><kbd>Ctrl+Z</kbd> <kbd>Ctrl+Y</kbd> <kbd>Ctrl+Shift+Z</kbd></td><td>Undo, redo (two ways)</td></tr>
+<tr data-actions="copy_settings paste_settings choose_settings"><td><kbd>Ctrl+C</kbd> <kbd>Ctrl+V</kbd> <kbd>Ctrl+Shift+V</kbd></td><td>Copy settings, paste them, choose what is pasted</td></tr>
+<tr data-actions="rate_0 rate_1 rate_2 rate_3 rate_4 rate_5"><td><kbd>0</kbd> <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> <kbd>5</kbd></td><td>No stars, one to five stars</td></tr>
+<tr data-actions="pick reject unflag"><td><kbd>P</kbd> <kbd>X</kbd> <kbd>U</kbd></td><td>Flag as pick, flag as rejected, remove flag</td></tr>
+<tr data-actions="rename"><td><kbd>F2</kbd></td><td>Rename</td></tr>
+<tr data-actions="recycle"><td><kbd>Delete</kbd></td><td>Move to the recycle bin; in the spots tool, remove the selected circle; side by side, only take the photo out of the view</td></tr>
+<tr data-actions="search"><td><kbd>Ctrl+F</kbd></td><td>Search file names</td></tr>
+<tr data-actions="new_folder"><td><kbd>Ctrl+Shift+N</kbd></td><td>New folder</td></tr>
+<tr data-actions="menu"><td><kbd>Menu</kbd> <kbd>Shift+F10</kbd></td><td>Menu, as with a right-click</td></tr>
+<tr data-actions="full_screen"><td><kbd>F11</kbd></td><td>Full screen</td></tr>
+<tr data-actions="settings"><td><kbd>Ctrl+,</kbd></td><td>Settings</td></tr>
+<tr data-actions="open_manual"><td><kbd>F1</kbd></td><td>This manual</td></tr>
+<tr data-actions="cancel"><td><kbd>Esc</kbd></td><td>Cancel, close, or end the selection</td></tr>
+</table>
+<h3>Gallery</h3>
+<table class="keys">
+<tr data-actions="open_selected"><td><kbd>Enter</kbd></td><td>Open the selected photo or folder</td></tr>
+<tr data-actions="large_view"><td><kbd>Space</kbd></td><td>Show the photo large, and back</td></tr>
+<tr data-actions="large_previous large_next large_first large_last"><td><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> <kbd>Home</kbd> <kbd>End</kbd></td><td>While it is large: previous photo (two keys), next photo (two keys), first, last</td></tr>
+<tr data-actions="large_zoom"><td><kbd>Z</kbd></td><td>While it is large: 100% and back</td></tr>
+<tr data-actions="toggle_filmstrip"><td><kbd>F</kbd></td><td>While it is large: show or hide the filmstrip</td></tr>
+<tr data-actions="side_by_side"><td><kbd>C</kbd></td><td>Show photos side by side, and back</td></tr>
+<tr data-actions="beside_left beside_right"><td><kbd>←</kbd> <kbd>→</kbd></td><td>While they are side by side: make the left or the right one active</td></tr>
+<tr data-actions="beside_previous beside_next"><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>While they are side by side: another photo in place of the active one</td></tr>
+<tr data-actions="beside_zoom"><td><kbd>Z</kbd></td><td>While they are side by side: 100% and back</td></tr>
+<tr data-actions="toggle_group"><td><kbd>B</kbd></td><td>Open or close a group</td></tr>
+<tr data-actions="open_parent"><td><kbd>Backspace</kbd></td><td>Open the folder around this one</td></tr>
+<tr data-actions="go_left go_right go_up go_down go_page_up go_page_down go_first go_last"><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>Page Up</kbd> <kbd>Page Down</kbd> <kbd>Home</kbd> <kbd>End</kbd></td><td>Go to another photo or folder</td></tr>
+<tr data-actions="select_left select_right select_up select_down select_page_up select_page_down select_first select_last"><td><kbd>Shift+←</kbd> <kbd>Shift+→</kbd> <kbd>Shift+↑</kbd> <kbd>Shift+↓</kbd> <kbd>Shift+Page Up</kbd> <kbd>Shift+Page Down</kbd> <kbd>Shift+Home</kbd> <kbd>Shift+End</kbd></td><td>Select up to there</td></tr>
+<tr data-actions="select_all"><td><kbd>Ctrl+A</kbd></td><td>Select all</td></tr>
+<tr data-actions="toggle_folders toggle_info"><td><kbd>Ctrl+B</kbd> <kbd>I</kbd></td><td>Show or hide the folders, the photo data</td></tr>
+</table>
+<h3>Editor</h3>
+<table class="keys">
+<tr data-actions="previous next"><td><kbd>←</kbd> <kbd>→</kbd></td><td>Previous photo, next photo</td></tr>
+<tr data-actions="zoom_fit zoom_full toggle_zoom"><td><kbd>Ctrl+0</kbd> <kbd>Ctrl+1</kbd> <kbd>Z</kbd></td><td>Whole photo, 100%, switch between them</td></tr>
+<tr data-actions="toggle_map"><td><kbd>M</kbd></td><td>Small map while zoomed in, also in the large view and with photos side by side</td></tr>
+<tr data-actions="mark_clipping"><td><kbd>J</kbd></td><td>Mark parts that are too dark or too bright</td></tr>
+<tr data-actions="show_history"><td><kbd>Ctrl+H</kbd></td><td>List of the steps</td></tr>
+<tr data-actions="show_before compare"><td><kbd>Y</kbd> <kbd>\</kbd> <kbd>Shift+Y</kbd></td><td>Before the edits (two keys), comparison with a line</td></tr>
+<tr data-actions="pick_white_balance"><td><kbd>W</kbd></td><td>Pick the white balance in the photo</td></tr>
+<tr data-actions="toggle_crop finish_crop"><td><kbd>C</kbd> <kbd>Enter</kbd></td><td>Crop, apply the crop</td></tr>
+<tr data-actions="turn_left turn_right"><td><kbd>Shift+R</kbd> <kbd>R</kbd></td><td>Turn left, turn right</td></tr>
+<tr data-actions="toggle_spots toggle_circles"><td><kbd>Q</kbd> <kbd>H</kbd></td><td>Spots, show or hide their circles</td></tr>
+</table>
+</div>
+<h3>With the mouse</h3>
+<div class="table">
+<table class="keys">
+<tr><td>Double-click a photo in the gallery</td><td>Open it for editing</td></tr>
+<tr><td>Drag from an empty place in the gallery</td><td>Select photos with a frame, with <kbd>Ctrl</kbd> in addition to those already selected</td></tr>
+<tr><td>Double-click a folder in the gallery</td><td>Show its photos</td></tr>
+<tr><td>Double-click the photo in the editor</td><td>Switch between the whole photo and 100%</td></tr>
+<tr><td>Wheel on the photo</td><td>Zoom in and out</td></tr>
+<tr><td><kbd>Shift</kbd>+drag on the photo</td><td>Zoom to the part in the frame (not while you crop)</td></tr>
+<tr><td>Double-click a slider</td><td>Set it back</td></tr>
+<tr><td>Right-click</td><td>Menu for photos, folders and the sections of the panel</td></tr>
+</table>
+</div>
+
+<h2 id="cameras">Which cameras work</h2>
+<p>Phausis opens raw files with the endings CR2, CR3, NEF, ARW, ORF, ORI, PEF, RAF, RW2, RWL and DNG, but not those of every camera. The simplest test is to open a folder with your own photos. A photo that isn’t supported is marked with “Cannot be read” and isn’t changed.</p>
+<div class="table">
+<table class="cameras">
+<tr><th>Canon CR3</th><td>These 29 cameras: EOS R, Ra, RP, R1, R3, R5, R5 C, R5 Mark II, R6, R6 Mark II, R6 Mark III, R7, R8, R10, R50, R50 V, R100; EOS 90D, 250D (Rebel SL3, Kiss X10, 200D Mark II), 850D (Rebel T8i, Kiss X10i), EOS-1D X Mark III; EOS M50 (Kiss M), M50 Mark II (Kiss M2), M6 Mark II, M200; PowerShot G5 X Mark II, G7 X Mark III, SX70 HS, V1. Newer ones open with approximate colours, unless they store their files in a new way.</td></tr>
+<tr><th>Canon CR2</th><td><b>Opens:</b> EOS 5D, 5D Mark II, 5D Mark III, 5D Mark IV, 5DS, 5DS R, 6D, 6D Mark II, 7D, 7D Mark II; EOS 30D, 40D, 50D, 60D, 70D, 77D (9000D), 80D; EOS 100D (Rebel SL1), 200D (Rebel SL2), 400D (Rebel XTi), 450D (Rebel XSi), 500D (Rebel T1i), 550D (Rebel T2i), 600D (Rebel T3i), 650D (Rebel T4i), 700D (Rebel T5i), 750D (Rebel T6i), 760D (Rebel T6s), 800D (Rebel T7i), 1000D (Rebel XS), 1100D (Rebel T3), 1200D (Rebel T5), 1300D (Rebel T6), 2000D (Rebel T7), 4000D (Rebel T100); EOS-1D Mark II N, 1D Mark IV, 1D X, 1D X Mark II; EOS M, M2, M3, M5, M6, M10, M100; PowerShot G1 X, G1 X Mark II, G1 X Mark III, G3 X, G5 X, G7 X, G7 X Mark II, G9 X, G9 X Mark II, G11, G12, G15, G16, S95, S100, S110, S120, SX50 HS, SX60 HS.<br><b>Doesn’t open:</b> EOS 20D, 350D (Rebel XT), EOS-1D Mark II, 1D Mark III, 1Ds Mark III, PowerShot G9, and files that the CHDK extension has written.</td></tr>
+<tr><th>Nikon NEF</th><td>These 81 cameras: Z 5, Z5II, Z 6, Z 6II, Z6III, Z 7, Z 7II, Z 8, Z 9, Z 30, Z 50, Z50II, Z f, Z fc, ZR; D1H, D2H, D2Hs, D2X, D2Xs, D3, D3S, D3X, D4, D4S, D5, D6, Df; D40, D40X, D50, D60, D70, D70s, D80, D90, D100, D200, D300, D300S, D500, D600, D610, D700, D750, D780, D800, D800E, D810, D810A, D850; D3000, D3100, D3200, D3300, D3400, D3500, D5000, D5100, D5200, D5300, D5500, D5600, D7000, D7100, D7200, D7500; Nikon 1 AW1, J1, J2, J3, J4, J5, S1, S2, V1, V2, V3; Coolpix A, Coolpix 8400, Coolpix 8800. Newer ones open with approximate colours, unless they store their files in a new way.</td></tr>
+<tr><th>Sony ARW</th><td>Depends on how the file is written, not on a list. Files of the α, NEX, RX and ZV cameras are mostly recognised, uncompressed or compressed. Those of the NEX-3 and of old DSLRs such as the α200 and α900 don’t open, and neither do “lossless compressed” files in a reduced size.</td></tr>
+<tr><th>Olympus and OM System ORF</th><td>Also depends on the file. Files of most cameras are recognised, from the E-10 to the OM-1, with high-resolution shots and their single pictures (ORI).</td></tr>
+<tr><th>Pentax PEF</th><td>These cameras: *ist D, *ist DS, *ist DS2, *ist DL, *ist DL2; K100D, K100D Super, K110D, K10D, K20D, K200D, K-m (K2000); K-x, K-r, K-7, K-5, K-5 II, K-5 IIs, K-3, K-3 II, K-3 Mark III, K-70, KF, KP, K-S1, K-S2, K-1, K-1 Mark II; 645D, 645Z; Samsung GX-1S, GX-1L. Of a Pixel Shift photo the first picture is shown. The K-3 Mark III Monochrome doesn’t open.</td></tr>
+<tr><th>Fujifilm RAF</th><td><b>Opens:</b> files of these cameras: X-Pro1, X-Pro2, X-Pro3; X-E1, X-E2, X-E2S, X-E3, X-E4, X-E5; X-T1, X-T2, X-T3, X-T4, X-T5, X-T10, X-T20, X-T30, X-T30 II, X-T30 III, X-T50; X-H1, X-H2, X-H2S; X-S10, X-S20; X-M1, X-M5; X100S, X100T, X100F, X100V, X100VI; X20, X30, X70, XQ1, XQ2; X-A1, X-A2, X-A3, X-A5, X-A7, X-A10, X-A20, X-T100, X-T200, XF10, FinePix X100 (the first one); GFX 50S, 50R, 50S II, 100, 100S, 100S II, 100 II, 100RF; FinePix S1, SL1000. Uncompressed, lossless compressed and compressed files all work.<br><b>Doesn’t open:</b> files of older FinePix cameras with a Super CCD or EXR sensor, also the X10, X-S1 and XF1.</td></tr>
+<tr><th>Panasonic RW2, Leica RWL</th><td>These cameras: Lumix G2, G3, G5, G6, G7 (G70), G9, G9 II, G10, G80 (G81, G85), G90 (G91, G95), G95D, G97, G100 (G110), G100D; GF1, GF2, GF6, GF7, GF8, GF10; GX1, GX7 Mark II (GX80, GX85), GX7 Mark III (GX9), GX8, GX800 (GX850, GX880); GM1, GM1S, GM5; GH1, GH2, GH3, GH4, GH5, GH5S, GH5 II, GH6, GH7; S1, S1H, S1R, S1 II, S1 IIE, S1R II, S5, S5 II, S5 IIX, S9; FZ28, FZ35 (FZ38), FZ45, FZ70, FZ80 (FZ82, FZ83), FZ100, FZ150, FZ200, FZ300 (FZ330), FZ1000, FZ1000 II, FZ2000 (FZ2500); LX3, LX7, LX10 (LX15), LX100, LX100 II; TZ60 (TZ61, ZS40), TZ70, TZ80 (TZ81, ZS60), TZ90 (TZ91), TZ95 (TZ96), TZ95D, TZ100 (TZ101, TZ110, ZS100, TX1), TZ200 (TZ202), TZ200D (ZS200D); LF1, FX150, CM1. Leica D-Lux 4, D-Lux 5, D-Lux 6, D-Lux (Typ 109), D-Lux 7; V-Lux 4, V-Lux 5, V-Lux (Typ 114); C (Typ 112), C-Lux. Photos show the whole sensor, even if another aspect ratio was set in the camera. Photos in the high-resolution mode of the S1R II don’t open.</td></tr>
+<tr><th>DNG</th><td>Opens when it holds the original data of a usual colour sensor, or finished colours that another program has already calculated (linear DNG). Repairing highlights isn’t available for linear DNG. Files of black-and-white cameras don’t open.</td></tr>
+</table>
+</div>
+<h3>What never opens</h3>
+<p>All other endings, Nikon files with <b>High Efficiency</b> compression, Nikon Coolpix (NRW), the Nikon D1X and Coolpix 5700, and the small raw sizes of Canon and Nikon (sRAW, mRAW, RAW S). For Canon’s C-RAW and Nikon’s “lossless compressed” there is no such limit.</p>
+<h3>How good are the colours?</h3>
+<ul>
+<li><b>A look like the camera’s own JPEGs</b> exists for 12 cameras. It is well tested for the Canon EOS 77D and 800D, Sony α7 II and α7 III and the OM System OM-1. It is <b>provisional</b>, made from few photos, for the Canon EOS 700D, Sony α6300, α7 IV and α9 III and the Olympus E-M10 Mark II, E-M1 Mark II and E-M1 Mark III. The 77D and 800D have two looks: a photo taken with the picture style Neutral starts with “Neutral”, one with any other style with “Auto”.</li>
+<li><b>All other cameras</b> start with the profile <b>Built-in</b>. It uses the colour data of the camera model or of the file. The colours should be right, but the photo can look different from the camera’s JPEG.</li>
+<li><b>A camera that Phausis doesn’t know</b> starts with the profile <b>Built-in (approximate)</b>, made from the other cameras of its maker, and a message says so. Its brightness and white balance are right, but its colours can be a little off.</li>
+</ul>
+<h3>What has been tested</h3>
+<p>Thoroughly only the Canon EOS 77D, with more than a thousand photos. For the other cameras there were single sample files: for about 45 of the CR3 and NEF cameras, for about 50 with CR2, for 13 with PEF, for about 25 with RAF, for 23 with RW2 and RWL, and for a few with ARW and ORF. Of 16 more PEF cameras about 25 more with RAF and about 100 more with RW2 and RWL only the start of a file was read. With CR2, the EOS-1D X and some PowerShots such as the G3 X, G5 X and G9 X weren’t tried with a complete photo. Compact cameras such as the G7 X and G7 X Mark III need a lens correction that Phausis doesn’t have, so their photos stay dark and bent towards the corners. Photos of Panasonic and Leica compact cameras are straight, but their corners can stay darker than in the camera’s JPEG.</p>
+
+<h2 id="help">When something doesn’t work</h2>
+<h3>Windows warns about the installer</h3>
+<p>The installer isn’t signed, so Windows says that it protected your PC. Click <b>More info</b> and then <b>Run anyway</b>, but only if you got the file from someone you trust.</p>
+<h3>Phausis doesn’t start</h3>
+<p>Phausis needs 64-bit Windows 10 or 11, as an experiment Windows 11 on ARM with the installer that ends in <code>arm64-setup.exe</code>, or <a href="#linux">Linux</a>, and a graphics card or chip with Vulkan 1.2. If a window says “Phausis cannot start”, install the newest driver from the site of its maker (NVIDIA, AMD or Intel) and restart the computer. So far Phausis has been tried on computers with an NVIDIA GeForce GTX 1080 and an Intel Arc Pro 140T, but not with AMD graphics. If an AI program has just used Phausis, close it and wait two minutes.</p>
+<h3>A photo doesn’t open</h3>
+<p>See whether your camera is in the list <a href="#cameras">above</a>. If it is, and other photos of it open, the file is probably damaged: copy it from the card again. If none of them open, make a problem report with the photo, see below.</p>
+<h3>The camera doesn’t appear in the import</h3>
+<p>Is it switched on, with its Wi-Fi off? Close other programs that use the camera, such as EOS Utility. If that doesn’t help, put the card into a card reader.</p>
+<h3>Photos look less sharp than expected</h3>
+<p>With little graphics memory, Phausis shows large photos without sharpening and noise reduction, and tells you so. Close other programs that use the graphics card.</p>
+<h3 id="report">Making a problem report</h3>
+<p>Did something go wrong, or did Phausis close by itself? Click the <b>?</b> button at the top right, then <b>Problem report…</b>. Phausis writes one ZIP file to the desktop. It contains notes of what the program did in its last starts, crash files if there are any, the settings, and data of the computer such as the graphics card. Your name, the name of the computer and your folders are replaced in the texts, but file names stay. Crash files can contain small parts of the program’s memory. If a certain photo makes trouble, you can add it too.</p>
+<p>Nothing of the report is sent. Look into the file if you like. The button <b>Open the page</b> brings you to <a href="https://siposcsaba89.github.io/phausis-releases/feedback.html">the page for problems and ideas</a>, which already knows your version, system and graphics card. Write there what you were doing when the problem came. Everything on it is public, so add the file only if everybody may see what is in it, above all your photo.</p>
+<p>You have an idea, or something is missing? The <b>?</b> button also has <b>Tell us what you think…</b>.</p>
+<h3 id="places">Where the settings are</h3>
+<p>On Windows in <code>%LOCALAPPDATA%\Phausis</code>. Type this into the address line of Explorer. On Linux in <code>~/.local/share/Phausis</code>. If you delete <code>settings.json</code> while Phausis is closed, it starts with its original settings. Don’t delete the folders <code>edits</code>, <code>presets</code> and <code>looks</code>.</p>
+
+<h2 id="credits">Photos in this manual</h2>
+<p>The photos in the pictures come from raw.pixls.us, a collection of sample files. Their authors have released them under the licence <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Some have been edited for the pictures.</p>
+<ul class="credits">
+<li data-photo="Coast/DSC_1561.NEF">Rocks in the sea, Nikon D3400: <a href="https://raw.pixls.us/getfile.php/1561/nice/Nikon%20-%20D3400%20-%2012bit%2012bit%20compressed%20(Lossy%20(type%202))%20(3:2).NEF">raw.pixls.us/1561</a></li>
+<li data-photo="Hills/DSC_8079.NEF">Green hills, Nikon D200: <a href="https://raw.pixls.us/getfile.php/8079/nice/Nikon%20-%20D200%20-%2012bit%20compressed%20(Lossy%20(type%201))%20(3:2).nef">raw.pixls.us/8079</a></li>
+<li data-photo="Hills/DSC_2902.NEF">Trees, Nikon D3500: <a href="https://raw.pixls.us/getfile.php/2902/nice/Nikon%20-%20D3500%20-%2012bit%2012bit%20compressed%20(Lossy%20(type%202))%20(3:2).NEF">raw.pixls.us/2902</a></li>
+<li data-photo="Town/IMG_5051.CR3">Town in winter, Canon EOS R3: <a href="https://raw.pixls.us/getfile.php/5051/nice/Canon%20-%20EOS%20R3%20-%203:2.CR3">raw.pixls.us/5051</a></li>
+<li data-photo="Hills/DSC_1325.NEF">Trees, Nikon D90: <a href="https://raw.pixls.us/getfile.php/1325/nice/Nikon%20-%20D90%20-%2012bit%2012bit%20compressed%20(Lossy%20(type%202))%20(3:2).NEF">raw.pixls.us/1325</a></li>
+<li data-photo="Garden/IMG_5635.CR3">Flower, Canon EOS R7: <a href="https://raw.pixls.us/getfile.php/5635/nice/Canon%20-%20EOS%20R7%20-%203:2.CR3">raw.pixls.us/5635</a></li>
+<li data-photo="Garden/IMG_7897.CR3">Flowers, Canon EOS R100: <a href="https://raw.pixls.us/getfile.php/7897/nice/Canon%20-%20EOS%20R100%20-%20CRAW%20(3:2).CR3">raw.pixls.us/7897</a></li>
+<li data-photo="Garden/IMG_4515.CR3">Chives, Canon EOS R: <a href="https://raw.pixls.us/getfile.php/4515/nice/Canon%20-%20EOS%20R%20-%203:2.CR3">raw.pixls.us/4515</a></li>
+<li data-photo="Animals/DSC_1883.NEF">Vulture, Nikon 1 J5: <a href="https://raw.pixls.us/getfile.php/1883/nice/Nikon%20-%201%20J5%20-%2012bit%2012bit%20compressed%20(Lossy%20(type%202))%20(3:2).nef">raw.pixls.us/1883</a></li>
+<li data-photo="At home/IMG_4662.CR3">Clay figures, Canon EOS R6: <a href="https://raw.pixls.us/getfile.php/4662/nice/Canon%20-%20EOS%20R6%20-%203:2.CR3">raw.pixls.us/4662</a></li>
+<li data-photo="At home/IMG_4694.CR3">Fruit, Canon EOS R5: <a href="https://raw.pixls.us/getfile.php/4694/nice/Canon%20-%20EOS%20R5%20-%203:2.CR3">raw.pixls.us/4694</a></li>
+<li data-photo="At home/DSC_0926.NEF">Fruit, Nikon D300: <a href="https://raw.pixls.us/getfile.php/926/nice/Nikon%20-%20D300%20-%2014bit%2014bit%20uncompressed%20(3:2).NEF">raw.pixls.us/926</a></li>
+<li data-photo="Town/DSC_2218.NEF">House, Nikon D5: <a href="https://raw.pixls.us/getfile.php/2218/nice/Nikon%20-%20D5%20-%2014bit%2014bit%20compressed%20(Lossy%20(type%202))%20(3:2).NEF">raw.pixls.us/2218</a></li>
+<li data-photo="Town/DSC_3647.NEF">Park and town, Nikon Z 50: <a href="https://raw.pixls.us/getfile.php/3647/nice/Nikon%20-%20Z%2050%20-%2014bit%2014bit%20compressed%20(3:2).NEF">raw.pixls.us/3647</a></li>
+<li data-photo="Town/IMG_6053.CR3">River, Canon PowerShot G7 X Mark III: <a href="https://raw.pixls.us/getfile.php/6053/nice/Canon%20-%20PowerShot%20G7%20X%20Mark%20III%20-%203:2.CR3">raw.pixls.us/6053</a></li>
+<li data-photo="Town/IMG_4656.CR3">Flower pot, Canon EOS M50: <a href="https://raw.pixls.us/getfile.php/4656/nice/Canon%20-%20EOS%20M50%20-%203:2.CR3">raw.pixls.us/4656</a></li>
+</ul>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phausis RAW: ingyenes RAW-előhívó Windowsra, Linuxra és Androidra</title>
+<meta name="description" content="A Phausis RAW ingyenes RAW-előhívó Windowsra, Linuxra és Androidra. Béta, tesztelőket keresek.">
+<link rel="alternate" hreflang="en" href="feedback.html">
+<link rel="icon" href="pictures/icon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="Phausis RAW: ingyenes RAW-előhívó Windowsra, Linuxra és Androidra">
+<meta property="og:description" content="A Phausis RAW ingyenes RAW-előhívó Windowsra, Linuxra és Androidra. Béta, tesztelőket keresek.">
+<meta property="og:image" content="https://siposcsaba89.github.io/phausis-releases/pictures/share.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://siposcsaba89.github.io/phausis-releases/feedback-hu.html">
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomhoz</a>
+<nav class="bar"><div class="wrap"><a class="home" href="hu.html"><img src="pictures/icon.svg" width="34" height="34" alt="">Phausis RAW</a><a class="wide" href="hu.html#cameras">Fényképezőgépek</a>
+<a class="wide" href="hu.html#how">Hogyan működik</a><a class="wide" href="manual/hu.html">Útmutató</a><a href="hu.html#download">Letöltés</a><a href="feedback-hu.html">Visszajelzés</a><a href="feedback.html" lang="en" hreflang="en">English</a></div></nav>
+<main id="main"><section class="water"><div class="wrap">
+<h1>Mit találtál?</h1><p class="lead">Egy hiba, egy gép, amelynek rosszak a színei, vagy egy ötlet: válaszd azt, amelyik a legjobban illik rá. Nem kellenek hozzá szakszavak.</p>
+<p class="known"></p><p class="note">Az űrlapok a GitHubon vannak, ingyenes fiók kell hozzájuk. Előbb azt hozd létre, aztán gyere vissza erre az oldalra.</p>
+<div class="three"><div><h3>Valami nem működött</h3><p>Írd meg, mit csináltál és mi történt. A programban a ? gomb alatt ott a „Hibajelentés…”, amely egy fájlba gyűjti a technikai részt, és megnyitja az űrlapot.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=4-magyar.yml&amp;title=Hiba%3A+">Hiba bejelentése</a></p></div>
+<div><h3>Egy gép képei nem jók</h3><p>Nem nyílik meg egy fotó, vagy nem jók a színei. Egy olyan próbafotó segít a legtöbbet, amelyet bárki láthat.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=4-magyar.yml&amp;title=F%C3%A9nyk%C3%A9pez%C5%91g%C3%A9p%3A+">Nem jók a képeim</a></p></div>
+<div><h3>Van egy ötleted</h3><p>Hiányzik valami, vagy lehetne egyszerűbb? Meséld el, hogyan dolgozol a fotóiddal.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=4-magyar.yml&amp;title=%C3%96tlet%3A+">Ötlet megosztása</a></p></div></div>
+<p class="note">Csak az első kérdés kötelező, és ott minden nyilvános. A Phausis jelentésfájlja segít, de ki is hagyhatod. A szövegeiben nincs benne a neved, a géped neve és a mappáid. A fotófájlok neve benne van, és az összeomlási fájlokban a program memóriájának kis részei is lehetnek. Ha bejelölted az „Ezzel a fotóval együtt” kapcsolót, maga a fotó is benne van. A GitHub 25 MB-os fájlokat fogad el.</p>
+<p class="note">Nincs GitHub-fiókod? Írj a <a href="mailto:phausis@outlook.com">phausis@outlook.com</a> címre. Csak én olvasom. A nagy nyers fájlok nem férnek el egy e-mailben, ezért előbb írd le, mi a baj a fotóval, és válaszolok.</p>
+<p class="note">A GitHub e-mailt küld, amikor válaszolok. Magyarul és angolul is írhatsz. <a href="https://github.com/siposcsaba89/phausis-releases/issues">Mit írtak mások?</a></p>
+</div></section></main>
+<footer><div class="wrap">
+<p>A saját eszközeiden ingyen használhatod, fizetett fotós munkához is. <a href="https://github.com/siposcsaba89/phausis-releases/blob/main/LICENCE.hu.txt">A licenc szövege</a></p>
+<p>© 2026 Sipos Csaba. Az ujjakhoz való elrendezés képén látható fotó a raw.pixls.us oldalról származik (CC0). A másik a saját képem, máshol nem használható fel. <a href="mailto:phausis@outlook.com">phausis@outlook.com</a></p>
+</div></footer>
+<script>
+const given = new URLSearchParams(location.hash.slice(1));
+const known = ['version', 'computer'].map(name => [name, (given.get(name) ?? '').slice(0, 300)]).filter(entry => entry[1]);
+if (known.length)
+    document.querySelector('.known').textContent = 'Ezt az űrlap a Phausistól kapja: ' + known.map(entry => entry[1]).join(', ');
+for (const link of document.querySelectorAll('[data-form]')) {
+    const address = new URL(link.href);
+    if (!address.searchParams.get('template').startsWith('3'))
+        for (const [name, value] of known)
+            address.searchParams.set(name, value);
+    link.href = address;
+}
+for (const link of document.querySelectorAll('a[hreflang]'))
+    link.href += location.hash;
+</script>
+</body>
+</html>

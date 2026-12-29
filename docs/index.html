@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phausis RAW: a free raw developer for Windows, Linux and Android</title>
+<meta name="description" content="Phausis RAW is a free raw developer for Windows, Linux and Android. It is a beta, and I am looking for testers.">
+<link rel="alternate" hreflang="hu" href="hu.html">
+<link rel="icon" href="pictures/icon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="Phausis RAW: a free raw developer for Windows, Linux and Android">
+<meta property="og:description" content="Phausis RAW is a free raw developer for Windows, Linux and Android. It is a beta, and I am looking for testers.">
+<meta property="og:image" content="https://siposcsaba89.github.io/phausis-releases/pictures/share.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://siposcsaba89.github.io/phausis-releases/">
+</head>
+<body>
+<a class="skip" href="#main">To the content</a>
+<nav class="bar"><div class="wrap"><a class="home" href="#"><img src="pictures/icon.svg" width="34" height="34" alt="">Phausis RAW</a><a class="wide" href="#cameras">Cameras</a>
+<a class="wide" href="#how">How it works</a><a class="wide" href="manual/en.html">Manual</a><a href="#download">Download</a><a href="feedback.html">Feedback</a><a href="hu.html" lang="hu" hreflang="hu">Magyar</a></div></nav>
+<main id="main">
+<header class="wrap intro">
+<h1>A free raw developer for Windows, Linux and Android. Beta, looking for testers.</h1>
+<p class="lead">You open a folder and develop your photos: exposure, colours, noise, sharpness, lens corrections and crop, exported as JPEG or 16-bit TIFF. There is no catalogue and no account. Your edits are saved in a small file beside each photo. Phausis can learn the look of your camera’s JPEGs from your own raw files, and it has the same tools on an Android tablet or phone.</p>
+<p class="lead">For many photos, this is all you need: open the folder, develop, export. Masks, separate sliders for single colours and colour spaces other than sRGB are not there yet, but I plan to add them. I have tested Phausis mostly with my own Canon EOS 77D, so I am looking for photographers who open their own raw files and tell me what looks wrong.</p>
+<div class="buttons"><a class="button" href="#download">Download the beta</a><a class="button quiet" href="#feedback">Report a problem or an idea</a><a class="button quiet" href="#cameras">Does it open my camera’s files?</a></div>
+<p class="note">Phausis never changes your raw files. Still, keep backups of your photos and edits, as with any beta. The source code is not public yet.</p>
+<img src="pictures/editor-en.jpg" width="1600" height="1000" alt="The editor: a mountain landscape with the histogram and the sliders beside it">
+</header>
+<section class="shade" id="download"><div class="wrap">
+<h2>Download</h2>
+<p class="note"><span data-before>If a button opens the list of versions, choose the file for your system there.</span><span data-new hidden>Newest version: <b data-version></b>.</span> <a href="https://github.com/siposcsaba89/phausis-releases/releases">All versions</a></p>
+<div class="two">
+<div id="get-windows"><h3>Windows</h3><p>Run the setup file. It needs no administrator rights. It isn’t signed yet, so Windows warns about an unknown program: choose “More info”, then “Run anyway”.</p><p class="act"><a class="button quiet" href="https://github.com/siposcsaba89/phausis-releases/releases" data-system="windows" data-file="setup.exe">Download</a> <a class="sum" hidden>Checksum of this file</a></p></div>
+<div id="get-linux"><h3>Linux</h3><p>Run the file in a terminal. It installs for you alone:</p><code>sh Phausis-<span data-version>VERSION</span>-linux-x64.sh</code><p>It adds Phausis to the menu of your programs. The file uninstall.sh in ~/.local/opt/phausis removes it.</p><p class="act"><a class="button quiet" href="https://github.com/siposcsaba89/phausis-releases/releases" data-system="linux" data-file="linux-x64.sh">Download</a> <a class="sum" hidden>Checksum of this file</a></p></div>
+<div id="get-android"><h3>Android</h3><p>For tablets and phones with Android 12 or newer. Tap the downloaded file. Android asks whether your browser may install apps: allow it.</p><p class="act"><a class="button quiet" href="https://github.com/siposcsaba89/phausis-releases/releases" data-system="android" data-file="android.apk">Download</a> <a class="sum" hidden>Checksum of this file</a></p></div>
+<div id="get-arm"><h3>Windows on ARM (Snapdragon)</h3><p>This version is an experiment. Automatic tests on an ARM computer have passed, but nobody has tried it with the graphics of a Snapdragon yet. If you do, please tell me how it went.</p><p class="act"><a class="button quiet" href="https://github.com/siposcsaba89/phausis-releases/releases" data-system="arm" data-file="arm64-setup.exe">Download</a> <a class="sum" hidden>Checksum of this file</a></p></div>
+</div>
+<p class="note"><a href="#need">What your device needs</a></p>
+</div></section>
+<section class="water" id="feedback"><div class="wrap">
+<h2>Report a problem or an idea</h2><p class="lead">Telling me this helps most. Open a folder of your own raw files and compare them with the program you normally use. If a photo looks wrong or doesn’t open, tell me the camera, and send the raw file if you can.</p>
+<p class="note">The forms are on GitHub, and you need a free account there. Create one first, then come back to this page.</p>
+<div class="three"><div><h3>Something went wrong</h3><p>Say what you did and what happened. In the program, the ? button has “Problem report…”, which collects the technical part into one file and opens the form.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=1-problem.yml">Report a problem</a></p></div>
+<div><h3>Photos of a camera look wrong</h3><p>A photo that doesn’t open, or colours that are not right. A test photo that everybody may see helps most.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=2-camera.yml">My photos look wrong</a></p></div>
+<div><h3>You have an idea</h3><p>Something is missing, or could be easier? Tell me how you work with your photos.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=3-idea.yml">Share an idea</a></p></div></div>
+<p class="note">Only the first question is required, and everything there is public. The report file from Phausis helps, but you can leave it out. It does not have your name, the name of your computer or your folders in its texts. It has the names of your photo files, and crash files can hold small parts of the program’s memory. If you ticked “Together with this photo”, the photo itself is inside. GitHub takes files up to 25 MB.</p>
+<p class="note">No GitHub account? Write to <a href="mailto:phausis@outlook.com">phausis@outlook.com</a>. Only I read it. Large raw files do not fit into an e-mail, so describe the photo first and I will answer.</p>
+<p class="note">GitHub sends you an e-mail when I answer. You can write in English or Hungarian. <a href="https://github.com/siposcsaba89/phausis-releases/issues">See what others wrote</a></p>
+</div></section>
+<section id="why"><div class="wrap">
+<h2>What is different</h2>
+<div class="two"><div><h3>It learns your camera’s look</h3><p>Phausis compares your own raw files with the JPEGs that the camera stored inside them. New photos can then start out like the camera’s JPEG. It needs at least 3 different scenes, better 10 or more, and takes a minute or two on your computer. It shows the pictures side by side and the difference as a number, and it refuses a look that is too far off. It does not work yet with Fujifilm X-Trans cameras or with DNG files. It copies a look; it is not a colour calibration. How well it works with cameras other than mine is one of the things I want to find out.</p></div>
+<div><h3>The same edits on Android</h3><p>A tablet or a phone has the same developing tools as the computer. Copy the folder with your photos, and you go on where you stopped. With a monitor, a keyboard and a mouse, you work as on a computer.</p></div>
+<div><h3>AI programs can work with it (MCP)</h3><p>Phausis has an MCP server for Windows and Linux. An AI program that supports MCP can sort, edit and export your photos through it. Nothing is connected until you do it yourself, and then it gets only the folders that you allow. It sees the pictures and may send them to its maker, so check its settings. Its steps are marked in the history of each photo, and you can undo them.</p></div>
+<div><h3>Small, and your edits stay beside your photos</h3><p>The Windows installer is 19 MB. The edits of each photo are in one readable file beside it. If you remove Phausis, your photos and edits stay.</p></div></div>
+</div></section>
+<section class="shade" id="all"><div class="wrap">
+<h2>What it can and can’t do</h2>
+<div class="two"><div><h3>It can</h3><ul><li>copy photos from a card or camera, and compare every copy with the original. This is new, so keep the card until you have seen the photos</li>
+<li>sort simply, with stars, flags, filters and two photos side by side</li>
+<li>change exposure, highlights, shadows, tone curve, white balance, vibrance and saturation</li>
+<li>reduce noise, sharpen and correct lens faults</li>
+<li>crop, straighten and cover dust spots</li>
+<li>copy settings to many photos, save presets, and undo even after a restart</li>
+<li>export JPEG and 16-bit TIFF</li></ul></div><div id="cannot"><h3>It cannot</h3><ul><li>edit parts of a photo with masks, brushes or layers</li>
+<li>remove larger things: the spot tool is for dust</li>
+<li>change single colours (HSL), or correct perspective</li>
+<li>export in a colour space other than sRGB</li>
+<li>write stars to XMP files (it reads them)</li>
+<li>edit JPEG, HEIC or TIFF files</li>
+<li>recognise what is in a photo, such as people or landscapes, or add keywords</li>
+<li>print, sync through a cloud, or run on a Mac</li></ul></div></div>
+<p class="note">Every function is explained, with pictures, in the <a href="manual/en.html">manual.</a></p>
+</div></section>
+<section id="android"><div class="wrap">
+<h2>On an Android tablet or phone, also with a monitor</h2><p class="lead">The Android app has the same developing tools and the same edit files, and it calculates on the device itself. On a fast tablet such as the Xiaomi Pad 8 Pro, the sliders follow your finger. An older phone such as the Galaxy S10e is slower, but usable. On Android you cannot delete photos in the app yet, importing from a real card has not been tried, and the app doesn’t look for new versions.</p><p class="lead">The layout for fingers has large controls. Connect the tablet or the phone to a monitor, add a keyboard and a mouse, switch to the layout of the computer, and you have a desktop program without a computer. I have tried this with a Xiaomi Pad 8 Pro and a Galaxy S25. For this, the device must support video output over USB-C. You can also use Phausis on the phone’s own screen, but there is little room.</p>
+<img class="wide-picture" src="pictures/tablet-en.jpg" width="1800" height="1202" loading="lazy" decoding="async" alt="The editor on a tablet: a creek between autumn trees, with large sliders beside it"><p class="note">The layout for fingers on a Xiaomi Pad 8 Pro.</p>
+</div></section>
+<section class="shade" id="cameras"><div class="wrap">
+<h2>Cameras</h2><p class="lead">Phausis reads the files of these cameras. I know the colours of the Canon EOS 77D best, from more than a thousand photos. Many others were checked with one file each, and some not yet. A photo from a camera it doesn’t know usually still opens, with approximate colours and a notice. The simplest test: open a folder of your own photos.</p>
+<dl class="makers"><div><dt>Canon</dt><dd>Almost 100 models with CR3 and CR2, from the EOS 5D to the R6 Mark III. Not: sRAW and mRAW</dd></div>
+<div><dt>Nikon</dt><dd>81 models with NEF, from the D1H to the Z 9 and Z6III. Not: High Efficiency compression and small raw</dd></div>
+<div><dt>Sony</dt><dd>Most α, NEX, RX and ZV cameras with ARW. Not: the NEX-3, old DSLRs such as the α200 and α900, lossless compression in size M or S, and the new compression of the α7 V</dd></div>
+<div><dt>Fujifilm</dt><dd>X and GFX cameras with RAF. Not: X10, X-S1 and XF1</dd></div>
+<div><dt>Olympus, OM System</dt><dd>Most cameras up to the OM-1, with ORF</dd></div>
+<div><dt>Panasonic, Leica</dt><dd>Lumix G and S, many compact cameras, and the Leica D-Lux, V-Lux and C-Lux</dd></div>
+<div><dt>Pentax</dt><dd>K cameras and the 645D and 645Z, with PEF</dd></div>
+<div><dt>Phones, drones, others</dt><dd>Most DNG files. Not: DNG from monochrome cameras</dd></div>
+<div><dt>Not yet</dt><dd>Raw files of Samsung, Sigma, Hasselblad and Phase One</dd></div></dl>
+</div></section>
+<section id="need"><div class="wrap">
+<h2>What you need</h2>
+<dl class="makers"><div><dt>System</dt><dd>64-bit Windows 10 or 11, Windows 11 on ARM as an experiment, or Linux: Ubuntu 24.04 or a distribution that is as new or newer</dd></div>
+<div><dt>Android</dt><dd>Android 12 or newer and a graphics chip with Vulkan 1.1. Tried on a Xiaomi Pad 8 Pro, a Galaxy S25 and a Galaxy S10e</dd></div>
+<div><dt>Graphics</dt><dd>On Windows and Linux, many graphics cards and graphics built into the processor will do, if their driver supports Vulkan 1.2. Phausis tells you when yours doesn’t. It is best to install the newest driver</dd></div>
+<div><dt>Memory</dt><dd>16 GB is comfortable. 8 GB should be enough, but I have not tried that. With a photo of 24 megapixels open, Phausis itself used about 0.6 to 0.9 GB, and 1.3 GB during an export</dd></div>
+<div><dt>Graphics memory</dt><dd>4 GB or more is best. With less, or with graphics built into the processor, it exports one photo at a time instead of two. If a large photo doesn’t fit, it should be shown without sharpening and noise reduction, and Phausis tells you so</dd></div>
+<div><dt>Disk</dt><dd>About 60 MB for the program on Windows, and up to about 0.5 GB for small previews</dd></div>
+<div><dt>Tried on</dt><dd>NVIDIA GeForce GTX 1080, NVIDIA RTX PRO 1000 and Intel Arc Pro 140T. AMD has not been tried yet</dd></div></dl>
+</div></section>
+<section class="shade" id="how"><div class="wrap">
+<h2>How it works</h2>
+<dl class="makers"><div><dt>Raw files</dt><dd>Phausis has its own decoders. Those for CR3 and compressed NEF are based on parts of LibRaw</dd></div>
+<div><dt>Demosaicing</dt><dd>For Bayer sensors, each pixel is filled in along the direction, across or down, that fits better. X-Trans has a method of its own</dd></div>
+<div><dt>Noise and sharpness</dt><dd>Noise is removed in overlapping blocks of 8 × 8 pixels (DCT). The starting strength comes from the noise measured in the photo, or from its ISO</dd></div>
+<div><dt>Lenses</dt><dd>Corrections from the photo, where Phausis can read them, or from the Lensfun data. Those inside Sony files are not used yet</dd></div>
+<div><dt>Colour</dt><dd>The basic colours come from the raw file, if it contains them, or else from the table of LibRaw. For some cameras, Phausis adds a look of its own, and it can learn one for yours. Known faults: a very bright, strong orange can turn pink, deep blue can tip towards violet, and tiny bright points can have coloured edges</dd></div>
+<div><dt>Your screen</dt><dd>Phausis asks the system for the colours of the screen. Profiles that hold only lookup tables are not used</dd></div>
+<div><dt>Edits</dt><dd>A readable JSON file beside each photo, with the last 100 steps. There is no catalogue</dd></div>
+<div><dt>Internet</dt><dd>No account and no upload. It looks for new versions only if you allow it</dd></div></dl>
+</div></section>
+<section id="story"><div class="wrap">
+<h2>Why I made it</h2><p class="lead">I began Phausis in 2018, because Canon’s Digital Photo Professional was very slow for me. I was working with CUDA and OpenCL, and saw how much time is lost when pictures are copied between the memory of the processor and that of the graphics card. So Phausis calculates on the graphics card and avoids these copies wherever it can. AI helped me make today’s program from my prototype.</p>
+</div></section>
+<section class="shade" id="questions"><div class="wrap">
+<h2>Questions</h2>
+<details><summary>Does it cost anything?</summary><p>No. The beta is free, also for paid photo work. You may not pass it on, so please share the link to this page instead. Later versions may have another licence.</p></details>
+<details><summary>Is the source code open?</summary><p>Not yet. I will probably publish it, but I have not decided when and under which licence. The parts of other projects and their licences are listed in the program.</p></details>
+<details><summary>Was it made with AI?</summary><p>With its help, yes. Phausis began in 2018 as my own prototype. It had a very simple interface and could open only Adobe DNG files. An AI assistant helped me make today’s program from it: the interface and how it looks, and the support for many cameras. Most of today’s code was written with it. I test Phausis with my own photos.</p></details>
+<details><summary>What happens to my photos if I remove it?</summary><p>Nothing. Your photos and the edits beside them stay. On Windows and Linux your presets stay too, and only the settings and caches go, if you want that. Android deletes the presets and settings together with the app, so back them up in the settings first.</p></details>
+<details><summary>How do I get new versions?</summary><p>On Windows and Linux, Phausis can tell you when there is a new one, if you allow it. On Android, look at this page. You download and install it yourself, and your edits stay.</p></details>
+<details><summary>How do I know that the download is complete?</summary><p>Beside each file is another one that ends in .sha256. It holds a checksum that you can compare. The download page explains how.</p></details>
+<details><summary>Where does the name come from?</summary><p>Phausis is a genus of fireflies. Say it “FOW-sis”, like “how”.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>Free to use on your own devices, also for paid photo work. <a href="https://github.com/siposcsaba89/phausis-releases/blob/main/LICENCE.txt">Read the licence</a></p>
+<p>© 2026 Csaba Sipos. The photo in the picture of the finger layout is from raw.pixls.us (CC0). The other one is my own and may not be used elsewhere. <a href="mailto:phausis@outlook.com">phausis@outlook.com</a></p>
+</div></footer>
+<script>
+const agent = navigator.userAgent;
+const here = /Android/.test(agent) ? 'android' : /Windows/.test(agent) ? 'windows' : /Linux/.test(agent) && !/CrOS|aarch64|arm/.test(agent) ? 'linux' : '';
+const highlight = system => {
+    for (const link of document.querySelectorAll('[data-file]'))
+        link.classList.toggle('quiet', link.dataset.system !== system);
+    if (system)
+        document.querySelector('.intro .button').href = '#get-' + system;
+};
+highlight(here);
+if (here === 'windows')
+    navigator.userAgentData?.getHighEntropyValues?.(['architecture']).then(values => values.architecture === 'arm' && highlight('arm'), () => {});
+fetch('https://raw.githubusercontent.com/siposcsaba89/phausis-releases/main/latest.json').then(answer => answer.ok ? answer.json() : null).then(list => {
+    const version = (list?.final?.windows ?? list?.beta?.windows)?.version;
+    if (list?.format !== 1 || !/^[0-9]+[.][0-9]+[.][0-9]+(-beta[.][0-9]+)?$/.test(version ?? ''))
+        return;
+    document.querySelector('[data-before]').hidden = true;
+    document.querySelector('[data-new]').hidden = false;
+    for (const text of document.querySelectorAll('[data-version]'))
+        text.textContent = version;
+    for (const link of document.querySelectorAll('[data-file]')) {
+        link.href = `https://github.com/siposcsaba89/phausis-releases/releases/download/v${version}/Phausis-${version}-${link.dataset.file}`;
+        const sum = link.nextElementSibling;
+        sum.href = link.href + '.sha256';
+        sum.hidden = false;
+    }
+}).catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+Phausis RAW: licence for the beta versions
+
+Copyright (C) 2026 Csaba Sipos
+
+This is an agreement between you and Csaba Sipos, the publisher of Phausis. By installing or using Phausis you agree to it. If you don't agree, don't install it.
+
+1. What you may do
+You may use Phausis free of charge, on any number of your own devices, for private purposes and for paid photo work. You may make copies for your own backup.
+
+2. Your photos are yours
+Your photos, your edits and everything you make with Phausis belong to you. The publisher gets no rights to them.
+
+3. What you may not do
+You may not pass Phausis on to others, publish it, sell it, rent it or lend it, and you may not run it as a service for others. Tell others where to download it instead. You may not decompile it, take it apart or change it, except where the law allows this even without the consent of the publisher.
+
+4. This is a beta
+Beta versions are unfinished and can contain faults, also some that damage or lose data. Keep backups of your photos and edits, and don't rely on Phausis alone for work that can't be repeated. There is no promise of support, of repairs or of further versions. Later versions can have another licence.
+
+5. No warranty, limited liability
+You get Phausis free of charge and as it is. As far as the law allows, the publisher gives no warranty of any kind and is not liable for damage that comes from using Phausis or from not being able to use it.
+This does not limit liability that the law does not let anyone limit, such as for damage caused on purpose or by gross negligence, or for harm to life, body or health. If you are a consumer, you keep all rights that the law of your country gives you and that an agreement can't take away.
+
+6. Parts made by others
+Phausis contains parts made by others, such as files of LibRaw, lens data, camera profiles, libraries and the DNG SDK of Adobe. They keep their own licences. Those licences alone decide what you may do with these parts, and nothing in this agreement limits the rights they give you. The parts are listed in CREDITS.md, and more is in COPYRIGHT.txt and in the folder "licences".
+
+7. End
+If you break this agreement, your right to use Phausis ends, and you have to delete it. If a part of this agreement is not valid, the rest still is.
+
+This agreement exists in English and Hungarian. If they differ, the English text counts, unless the law that protects you as a consumer says otherwise.

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phausis RAW: a free raw developer for Windows, Linux and Android</title>
+<meta name="description" content="Phausis RAW is a free raw developer for Windows, Linux and Android. It is a beta, and I am looking for testers.">
+<link rel="alternate" hreflang="hu" href="feedback-hu.html">
+<link rel="icon" href="pictures/icon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="Phausis RAW: a free raw developer for Windows, Linux and Android">
+<meta property="og:description" content="Phausis RAW is a free raw developer for Windows, Linux and Android. It is a beta, and I am looking for testers.">
+<meta property="og:image" content="https://siposcsaba89.github.io/phausis-releases/pictures/share.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://siposcsaba89.github.io/phausis-releases/feedback.html">
+</head>
+<body>
+<a class="skip" href="#main">To the content</a>
+<nav class="bar"><div class="wrap"><a class="home" href="index.html"><img src="pictures/icon.svg" width="34" height="34" alt="">Phausis RAW</a><a class="wide" href="index.html#cameras">Cameras</a>
+<a class="wide" href="index.html#how">How it works</a><a class="wide" href="manual/en.html">Manual</a><a href="index.html#download">Download</a><a href="feedback.html">Feedback</a><a href="feedback-hu.html" lang="hu" hreflang="hu">Magyar</a></div></nav>
+<main id="main"><section class="water"><div class="wrap">
+<h1>What did you find?</h1><p class="lead">A fault, a camera with wrong colours, or an idea: choose what fits best. You don’t need technical words.</p>
+<p class="known"></p><p class="note">The forms are on GitHub, and you need a free account there. Create one first, then come back to this page.</p>
+<div class="three"><div><h3>Something went wrong</h3><p>Say what you did and what happened. In the program, the ? button has “Problem report…”, which collects the technical part into one file and opens the form.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=1-problem.yml">Report a problem</a></p></div>
+<div><h3>Photos of a camera look wrong</h3><p>A photo that doesn’t open, or colours that are not right. A test photo that everybody may see helps most.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=2-camera.yml">My photos look wrong</a></p></div>
+<div><h3>You have an idea</h3><p>Something is missing, or could be easier? Tell me how you work with your photos.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=3-idea.yml">Share an idea</a></p></div></div>
+<p class="note">Only the first question is required, and everything there is public. The report file from Phausis helps, but you can leave it out. It does not have your name, the name of your computer or your folders in its texts. It has the names of your photo files, and crash files can hold small parts of the program’s memory. If you ticked “Together with this photo”, the photo itself is inside. GitHub takes files up to 25 MB.</p>
+<p class="note">No GitHub account? Write to <a href="mailto:phausis@outlook.com">phausis@outlook.com</a>. Only I read it. Large raw files do not fit into an e-mail, so describe the photo first and I will answer.</p>
+<p class="note">GitHub sends you an e-mail when I answer. You can write in English or Hungarian. <a href="https://github.com/siposcsaba89/phausis-releases/issues">See what others wrote</a></p>
+</div></section></main>
+<footer><div class="wrap">
+<p>Free to use on your own devices, also for paid photo work. <a href="https://github.com/siposcsaba89/phausis-releases/blob/main/LICENCE.txt">Read the licence</a></p>
+<p>© 2026 Csaba Sipos. The photo in the picture of the finger layout is from raw.pixls.us (CC0). The other one is my own and may not be used elsewhere. <a href="mailto:phausis@outlook.com">phausis@outlook.com</a></p>
+</div></footer>
+<script>
+const given = new URLSearchParams(location.hash.slice(1));
+const known = ['version', 'computer'].map(name => [name, (given.get(name) ?? '').slice(0, 300)]).filter(entry => entry[1]);
+if (known.length)
+    document.querySelector('.known').textContent = 'The form gets this from Phausis: ' + known.map(entry => entry[1]).join(', ');
+for (const link of document.querySelectorAll('[data-form]')) {
+    const address = new URL(link.href);
+    if (!address.searchParams.get('template').startsWith('3'))
+        for (const [name, value] of known)
+            address.searchParams.set(name, value);
+    link.href = address;
+}
+for (const link of document.querySelectorAll('a[hreflang]'))
+    link.href += location.hash;
+</script>
+</body>
+</html>

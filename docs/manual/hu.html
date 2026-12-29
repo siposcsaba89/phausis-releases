@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phausis RAW: használati útmutató</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<nav aria-label="Tartalom">
+<div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" aria-hidden="true"><defs><clipPath id="letter"><path d="M192 0H704A192 192 0 0 1 896 192V576A192 192 0 0 1 704 768H384V1024H192A64 64 0 0 1 128 960V64A64 64 0 0 1 192 0Z"/></clipPath></defs><g clip-path="url(#letter)"><rect x="620" width="276" height="276" fill="#e84c68"/><rect x="620" y="492" width="276" height="276" fill="#27ae86"/><rect x="620" y="256" width="276" height="256" fill="#f3b955"/><rect x="364" width="276" height="276" fill="#b96cf0"/><rect x="364" y="492" width="276" height="276" fill="#4cc6e6"/><rect x="128" width="256" height="1024" fill="#5260ea"/><rect x="384" y="256" width="256" height="256" fill="#ffffff"/></g></svg> Phausis</div>
+<ol>
+<li><a href="#start">Első lépések</a></li>
+<li><a href="#safe">A fotóid biztonságban vannak</a></li>
+<li><a href="#gallery">Fotók keresése és rendezése</a></li>
+<li><a href="#import">Importálás fényképezőgépről vagy kártyáról</a></li>
+<li><a href="#develop">Egy fotó kidolgozása</a></li>
+<li><a href="#export">Exportálás</a></li>
+<li><a href="#screen">Színek a képernyőn</a></li>
+<li><a href="#settings">Beállítások</a></li>
+<li><a href="#tablet">Androidos tableten</a></li>
+<li><a href="#linux">Linuxon</a></li>
+<li><a href="#ai">AI-programok</a></li>
+<li><a href="#keys">Billentyűk</a></li>
+<li><a href="#cameras">Támogatott fényképezőgépek</a></li>
+<li><a href="#help">Ha valami nem működik</a></li>
+<li><a href="#credits">Az útmutató fotói</a></li>
+</ol>
+<p class="language"><a href="en.html" lang="en" hreflang="en">In English</a></p>
+</nav>
+
+<main>
+<h1>Phausis RAW használati útmutató</h1>
+<p class="lead">A Phausis RAW a fényképezőgéped RAW fotóit dolgozza ki, és segít rendben tartani őket. Ez az útmutató megmutatja, hol érdemes kezdeni, és mit jó tudni az egyes lépésekről.</p>
+<p class="note">Ez <b>bétaverzió</b>. Eddig kevés számítógépen és kevés fényképezőgéppel próbáltuk ki, ezért számíts hibákra. A fontos fotóidról legyen másolatod, ahogy bármely más program mellett is. Ha valami nem működik, <a href="#report">kérlek, írd meg nekem</a>.</p>
+
+<h2 id="start">Első lépések</h2>
+<p>Öt perc elég az első kész fotóhoz.</p>
+<ol>
+<li><b>Nyiss meg egy mappát.</b> Kattints jobbra fent a mappa gombra, nyomd meg a <kbd>Ctrl+O</kbd> billentyűket, vagy húzz egy mappát az ablakra. Az almappái csempeként jelennek meg a fotók felett: dupla kattintásra megnyílnak.</li>
+<li><b>Nézz körül.</b> Egy kattintás kijelöli a fotót, és jobb oldalon megmutatja az adatait. Dupla kattintásra megnyílik szerkesztésre.</li>
+<li><b>Próbáld ki ezeket a csúszkákat,</b> ebben a sorrendben: <b>Expozíció</b> az általános fényerőhöz, <b>Csúcsfények</b> balra, ha túl világos az ég, <b>Árnyékok</b> jobbra, ha a sötét részeken kevés látszik, <b>Színhőmérséklet</b>, ha a fotó túl kék vagy túl sárga, és <b>Élénkség</b> az erősebb színekhez.</li>
+<li><b>Hasonlítsd össze.</b> Az <kbd>Y</kbd> megmutatja a módosítások előtti fotót, újabb megnyomásra visszatér a mostani. Ha duplán kattintasz egy csúszkára, visszaáll az alapértéke.</li>
+<li><b>Exportáld.</b> Nyomd meg a <kbd>Ctrl+E</kbd> billentyűket, és válaszd az <b>Exportálás</b> gombot. A kész JPEG a fotó melletti „Export” almappába kerül.</li>
+</ol>
+<p>Menteni nem kell semmit. A fenti <b>Galéria</b> gombbal vagy a <kbd>G</kbd> billentyűvel visszajutsz az összes fotóhoz.</p>
+
+<figure>
+<div class="picture">
+<img src="pictures/hu/gallery.jpg" width="1600" height="1000" alt="A galéria: balra a mappák, középen a fotók, jobbra a kijelölt fotó adatai">
+<i style="left:74.8%;top:6.9%">1</i><i style="left:12.6%;top:9.5%">2</i><i style="left:59.1%;top:18%">3</i><i style="left:52.5%;top:12.9%">4</i><i style="left:97%;top:10.3%">5</i><i style="left:33%;top:97.6%">6</i><i style="left:71.4%;top:6.9%">7</i><i style="left:87.4%;top:6.9%">8</i>
+</div>
+<ol class="legend">
+<li>Mappa megnyitása</li>
+<li>A mappáid</li>
+<li>A kijelölt fotó</li>
+<li>Szűrés csillag, jelölés és más alapján</li>
+<li>A fotó csillagai, jelölése és adatai</li>
+<li>A fotók sorrendje</li>
+<li>Importálás fényképezőgépről vagy kártyáról</li>
+<li>Súgó: ez az útmutató (<kbd>F1</kbd>) és a <a href="#report">hibajelentés</a></li>
+</ol>
+</figure>
+
+<figure>
+<div class="picture">
+<img src="pictures/hu/editor.jpg" width="1600" height="1000" alt="A szerkesztő: balra a fotó, jobbra a beállítások panelje">
+<i style="left:75%;top:10%">1</i><i style="left:75%;top:25.6%">2</i><i style="left:75%;top:36.6%">3</i><i style="left:75%;top:57.6%">4</i><i style="left:36.4%;top:90%">5</i><i style="left:56.1%;top:90%">6</i><i style="left:53.5%;top:6.9%">7</i><i style="left:78.7%;top:6.9%">8</i>
+</div>
+<ol class="legend">
+<li>Hisztogram: balra a sötét, jobbra a világos részek</li>
+<li>Kidolgozás, vágás vagy foltok eltávolítása</li>
+<li>Fehéregyensúly</li>
+<li>Fény: expozíció, csúcsfények, árnyékok és a többi</li>
+<li>Csillagok és jelölések</li>
+<li>Összehasonlítás a módosítások előtti fotóval</li>
+<li>Visszavonás és ismétlés</li>
+<li>Exportálás</li>
+</ol>
+</figure>
+
+<h2 id="safe">A fotóid biztonságban vannak</h2>
+<p><b>A Phausis soha nem módosítja a RAW fájlt.</b> Csak azt jegyzi fel, mit állítottál be, és a képet mindig ebből számítja ki. Így bármikor visszatérhetsz az eredetihez, akár évek múlva is.</p>
+<p>A módosítások maguktól mentődnek egy kis fájlba a fotó mellé. Az <code>IMG_1234.CR2</code> esetében ez az <code>IMG_1234.CR2.phausis.json</code>. Ebben vannak a csillagok, a jelölés és az összes lépés is, ezért a visszavonás újraindítás után is működik.</p>
+<ul>
+<li><b>Biztonsági mentés:</b> másold le a fotók teljes mappáját, a <code>.phausis.json</code> végű fájlokkal együtt. A stílusokról és a többiről <a href="#backup">lejjebb</a> olvashatsz.</li>
+<li><b>Áthelyezés és átnevezés:</b> a Phausisban végezd. Így a módosítások és a fényképezőgép JPEG-fájlja is a fotóval marad. Más programban neked kellene a <code>.phausis.json</code> fájlt is a fotóval együtt áthelyezned.</li>
+<li><b>Ha a mappa nem írható,</b> például egy zárolt kártyán: a módosítások a <a href="#places">beállítások mellé</a>, az <code>edits</code> mappába kerülnek.</li>
+</ul>
+<p>A Phausis frissítése nem nyúl a fotóidhoz, a módosításaidhoz és a beállításaidhoz. Az eltávolítása sem, de Windowson a végén megkérdezi, hogy törölje-e a beállításokat, a naplókat és a gyorsítótárakat is. Linuxon ezt az <code>uninstall.sh --purge</code> végzi el. A fotók, a módosítások, a stílusok és a megtanult színvilágok mindig megmaradnak.</p>
+<h3 id="backup">A stílusok, a színvilágok és a beállítások mentése</h3>
+<p>Nyisd meg a beállításokat, és a <b>Biztonsági mentés</b> sorban válassz egy mappát. A Phausis egyetlen fájlt ír oda, például <code>Phausis-backup-2026-12-29.zip</code> néven. Ebben vannak a stílusaid, a megtanult színvilágok, az importált fotók listája, a beállítások és azok a módosítások, amelyeket nem lehetett a fotók mellé menteni. Készíts ilyet, mielőtt számítógépet váltasz vagy eltávolítod az alkalmazást egy táblagépről, és a fájlt máshol őrizd.</p>
+<p>A <b>Mentés visszaállítása</b> hozzáadja, ami hiányzik, és soha nem cseréli le, ami megvan: az azonos nevű, de más tartalmú stílus <i>Név (2)</i> néven kerül be. A beállítások csak akkor jönnek át, ha ezt bekapcsolod. A fotók melletti módosítások nincsenek a fájlban, mert a fotókkal együtt utaznak. A többi módosítást a program csak akkor találja meg, ha a fotók mappája és neve ugyanaz, mint korábban.</p>
+
+<h2 id="gallery">Fotók keresése és rendezése</h2>
+<h3>Mappák</h3>
+<p>A számítógéped mappáit bal oldalon találod (a <kbd>Ctrl+B</kbd> elrejti és megjeleníti őket). Kattints egy mappára a jobb gombbal, ha a kedvencekhez szeretnéd adni, vagy új mappát hoznál létre benne.</p>
+<p>A galéria egy mappa fotóit mutatja, felettük csempeként az almappáit. Egy csempére duplán kattintva megnyílik a mappa, a <kbd>Backspace</kbd> pedig visszavisz az azt befoglaló mappába. A nyílbillentyűkkel a csempékről a fotókra és vissza is léphetsz, és az <kbd>Enter</kbd> a csempét is megnyitja. A csempék kis képei olyan fotók, amelyeket a Phausis már megmutatott.</p>
+<p>A fotók feletti <b>Almappák fotói is</b> kapcsoló az összes almappa fotóit is megmutatja, amíg másik mappát nem nyitsz meg. Ilyenkor minden fotónál a mappája is látszik. Egy nagy mappánál ez sokáig tarthat: a fotók feletti sor mutatja, hol tart, és a <b>Leállítás</b> gombbal megállíthatod. Amit addig megtalált, az megmarad, az <b>Újraolvasás</b> pedig elölről kezdi. Ha mindig látni szeretnéd az almappák fotóit, kapcsold be a mappák alatt az <b>Almappákkal együtt</b> kapcsolót. Ez egész meghajtóra nem érvényes. A rejtett mappák kimaradnak, hacsak nem te magad nyitsz meg egyet.</p>
+<h3>Csillagok és jelölések</h3>
+<p>Az <kbd>1</kbd>–<kbd>5</kbd> billentyűkkel csillagot adhatsz egy fotónak, a <kbd>0</kbd> leveszi őket. A <kbd>P</kbd> kiválasztottként, az <kbd>X</kbd> elutasítottként jelöli meg, az <kbd>U</kbd> törli a jelölést. Az elutasítás semmit sem töröl. A Phausis azokat a csillagokat is mutatja, amelyeket például a Lightroom vagy a darktable mentett a fotó melletti <code>.xmp</code> fájlba, amíg itt nem szerkeszted vagy jelölöd meg a fotót, és ezeket a fájlokat sosem módosítja.</p>
+<p class="tip">Egy kirándulás után nézd végig a fotókat egyszer a nyílbillentyűkkel, és csak a <kbd>P</kbd> és az <kbd>X</kbd> billentyűt használd. Utána szűrj a kiválasztottakra, és ott kezdd a szerkesztést.</p>
+<h3>Egy fotó nagyban</h3>
+<p>A <kbd>Space</kbd> az egész ablakban megmutatja a kijelölt fotót. Ugyanezt teszi a két nyilat ábrázoló gomb, amely akkor jelenik meg, amikor a fotóra mutatsz. A nyílbillentyűkkel a többi fotóra léphetsz, a csillagok és a jelölések pedig ugyanazokkal a billentyűkkel működnek, mint a galériában, vagy kattintással az alsó sávban. A sávon látod, hányadik fotónál tartasz, mi a neve, és melyik mappában van. Az <kbd>I</kbd> megmutatja a dátumot, az expozíciót, a fényképezőgépet és az objektívet is. A sáv fölötti filmszalagon a szomszédos fotók vannak: kattints arra, amelyikre lépni szeretnél, vagy rejtsd el az <kbd>F</kbd> billentyűvel. Az egérgörgővel úgy lapozhatsz benne, hogy a nagy fotó nem változik, a méretét pedig a sávban lévő csúszkával állíthatod. A fotók sorrendje közben nem változik, akkor sem, ha valamelyik már nem felel meg a szűrőnek. A bal felső <b>Galéria</b> gomb, a <kbd>Space</kbd> vagy az <kbd>Esc</kbd> visszavisz a galériába, az <kbd>Enter</kbd> megnyitja a fotót szerkesztésre.</p>
+<p>Azt a képet látod, amelyet a fényképezőgép a fotóban eltárolt. Ez kissé eltérhet attól, amit a szerkesztő mutat. A már szerkesztett fotók a módosításaiddal jelennek meg, és a nevük mellett kis ceruza látható. Amíg a Phausis kiszámolja a képet, kis előnézetet látsz, és ezt felirat is jelzi.</p>
+<p>Az élességet 100%-on ítélheted meg: kattints a fotóra, vagy nyomd meg a <kbd>Z</kbd> billentyűt, és húzással mozgasd a képet. A görgő fokozatosan nagyít. Ha egy részletet a lehető legnagyobban szeretnél látni, tartsd lenyomva a <kbd>Shift</kbd> billentyűt, és húzz köré keretet. Az <kbd>Esc</kbd> elveti a keretet. A következő fotónál ugyanaz a rész marad látható, így könnyű összehasonlítani a hasonló képeket. A sarokban egy kis áttekintő kép mutatja, melyik részt látod. Kattints bele, vagy húzd benne a keretet, ha máshová szeretnél jutni, az <kbd>M</kbd> billentyűvel pedig elrejtheted. Ha a fényképezőgép csak kis képet tárolt el, az éles képet a Phausis számolja ki, és ilyenkor a színek kissé változhatnak. A nyilat és vonalat ábrázoló gombbal a Phausis a következő fotóra lép, amint csillagot vagy jelölést adsz.</p>
+<p>A fotóra jobb gombbal kattintva ugyanaz a menü nyílik meg, mint a galériában. Amit itt teszel, például átnevezés, exportálás vagy beállítások beillesztése, mindig csak a látható fotóra vonatkozik, akkor is, ha a galériában több fotó van kijelölve. A <kbd>Delete</kbd> után a következő fotó jelenik meg. Ha a felső szélre mutatsz, megjelennek az ablakot kis méretre, teljes méretre állító és bezáró gombok.</p>
+<figure><img src="pictures/hu/large.jpg" width="1600" height="1000" alt="Egy fotó a teljes ablakban, alatta a filmszalag és a sáv"></figure>
+<h3>Szűrés és keresés</h3>
+<p>A fotók feletti sorban csillag, jelölés és szerkesztettség szerint szűrhetsz. A <b>Továbbiak</b> alatt a fényképezőgépet, az objektívet, az ISO-értéket, a dátumot és a fájltípust találod. A <b>Minden fotó</b> nemcsak a mostani mappában keres, hanem az összesben, amelyet a Phausisban már megnyitottál. Ha az egész gyűjteményedet szeretnéd, nyisd meg egyszer a mappáját, és válaszd a <b>Almappák fotói is</b> kapcsolót. A <kbd>Ctrl+F</kbd> a fájlnevekben keres.</p>
+<h3>Egy sorozat legélesebb fotója</h3>
+<p>Válaszd a <b>Rendezés</b> mellett az <b>Élesség</b> lehetőséget, majd kattints a <b>Kiszámítás</b> gombra. Így könnyebb megtalálni a legjobbat több hasonló fotó közül. Ez csak sorrend, nem ítélet: egy ködös táj akkor is a lombok mögé kerül, ha éles.</p>
+<h3>Több fotó egyszerre</h3>
+<p>Fotókat <kbd>Ctrl</kbd>+kattintással jelölhetsz ki, egy tartományt <kbd>Shift</kbd>+kattintással, az összeset a fotók fölötti <b>Összes kijelölése</b> gombbal vagy a <kbd>Ctrl+A</kbd> billentyűkkel. A csillagok, a jelölések, a stílusok, az exportálás, az átnevezés, az áthelyezés és a törlés ilyenkor mindegyikre vonatkozik.</p>
+<p>Egérrel keretet is rajzolhatsz: nyomd le a gombot egy üres helyen a fotók között, és húzd az egeret. Minden fotó ki lesz jelölve, amelyhez a keret hozzáér. Ha az elején lenyomva tartod a <kbd>Ctrl</kbd> vagy a <kbd>Shift</kbd> billentyűt, a korábban kijelöltek is kijelölve maradnak. A felső és az alsó szél közelében a galéria magától görget. Az <kbd>Esc</kbd> visszahozza a régi kijelölést.</p>
+<p>Ha a fotók <b>Idő</b> szerint vannak rendezve, minden nap külön címsort kap. Ha rákattintasz, az adott nap összes fotója ki lesz jelölve. <kbd>Ctrl</kbd>+kattintással a már kijelöltekhez adhatod őket.</p>
+<figure><img src="pictures/hu/selection.jpg" alt="A fotók alatti sáv három kijelölt fotóval" width="959" height="51"><figcaption>Ha több fotó van kijelölve, az alsó sáv mutatja, mit tehetsz velük: beállítások másolása és beillesztése, stílus alkalmazása, exportálás és a kijelölés megszüntetése.</figcaption></figure>
+<h3>Sorozatok csoportban</h3>
+<p>A gyorsan egymás után készült fotók hamar megtöltik a galériát. Kapcsold be a fotók felett a <b>Sorozatok egyben</b> kapcsolót, és a Phausis minden sorozatot egyetlen fotóként mutat, rajta a fotók számával. Ez <b>Idő</b> szerinti rendezésnél működik, és legalább három fotó kell hozzá ugyanabból a fényképezőgépből, amelyek között legfeljebb egy-egy másodperc telt el. A beállításokban hosszabb szünetet is választhatsz.</p>
+<p>A csoportot a <kbd>B</kbd> billentyűvel vagy a számra kattintva nyithatod meg, és a <kbd>B</kbd> be is zárja. A zárt csoport tetején a kiválasztottként megjelölt fotó van, ha nincs ilyen, akkor a legtöbb csillagot kapott. Nyisd meg tehát a csoportot, nézd végig a nyílbillentyűkkel, jelöld meg a legjobbat, és zárd be. Ha nem összetartozó fotók kerültek egy csoportba, kattints rájuk a jobb gombbal, és válaszd az <b>Ezeket ne csoportosítsa</b> lehetőséget. Ez addig érvényes, amíg másik mappát nem nyitsz meg.</p>
+<p>Ugyanebben a menüben a <b>Legélesebb megkeresése</b> kiszámítja a csoport fotóinak élességét, és megjelöli a legélesebbet. Vedd ezt támpontnak: egy éles háttér többet számíthat, mint egy életlen arc.</p>
+<p>Zárt csoportnál a beállítások beillesztése és alaphelyzetbe állítása, a stílusok és az exportálás a csoport <b>összes fotójára</b> vonatkozik. Az alsó sáv mutatja, hány fotó ez. A csillagok, a jelölések, az átnevezés, az áthelyezés és a törlés <b>csak a legfelső fotóra</b> vonatkozik. Ha ezt mindegyikkel szeretnéd megtenni, nyisd meg a csoportot, és kattints a számára.</p>
+<h3>Két fotó egymás mellett</h3>
+<p>Ha két hasonló fotó közül a jobbat keresed, jelöld ki mindkettőt, és nyomd meg a <kbd>C</kbd> billentyűt, vagy kattints rájuk a jobb gombbal, és válaszd a <b>Megtekintés egymás mellett</b> lehetőséget. Az aktív fotónak narancssárga kerete van. A <kbd>←</kbd> és a <kbd>→</kbd> billentyűvel vagy kattintással választhatod ki. A csillagok és a jelölések mindig az aktív fotóra vonatkoznak.</p>
+<p>Ha az aktív fotóra kattintasz, vagy megnyomod a <kbd>Z</kbd> billentyűt, mindkettő 100%-on látszik. A görgővel, húzással és a <kbd>Shift</kbd> billentyűvel rajzolt kerettel a kettő együtt mozog, így mindig ugyanazt a részt látod mindkettőn. Az aktív fotó sarkában lévő kis áttekintő kép is mindkettőt mozgatja, az <kbd>M</kbd> billentyűvel elrejtheted.</p>
+<p>Több fotóval is működik: jelöld ki őket, vagy nyomd meg a <kbd>C</kbd> billentyűt egy csoport egyik fotóján. Egyszerre kettőt látsz, és a <kbd>↑</kbd> meg a <kbd>↓</kbd> másik fotót hoz az aktív helyére, miközben a másik oldal marad. Tartsd tehát az egyik oldalon az eddigi legjobbat, és a másikon nézd végig a többit. A <kbd>Delete</kbd> itt csak a nézetből veszi ki az aktív fotót. <b>A fájl a helyén marad.</b></p>
+<p>Az <kbd>Esc</kbd> vagy a <kbd>C</kbd> visszavisz, és ott az aktív fotó lesz kijelölve. Az <kbd>Enter</kbd> megnyitja szerkesztésre. Amíg a fotók egymás mellett vannak, nem lehet átnevezni, áthelyezni, törölni, exportálni, beállításokat beilleszteni és visszavonni.</p>
+<h3>Átnevezés, áthelyezés, törlés</h3>
+<p>Kattints a kijelölt fotókra a jobb gombbal:</p>
+<ul>
+<li><b>Átnevezés…</b> (<kbd>F2</kbd>): több fotó neve a dátumból, egy helyszínből és egy sorszámból állhat össze. A <kbd>Ctrl+Z</kbd> visszavonja, amíg be nem zárod a Phausist.</li>
+<li><b>Áthelyezés mappába…</b>: a módosítások és a fényképezőgép JPEG-fájlja is a fotóval megy. Ha a mappa másik meghajtón van, az eredeti fájlok csak a másolatok ellenőrzése után törlődnek. Az áthelyezés nem vonható vissza, de a fotókat visszahelyezheted.</li>
+<li><b>Áthelyezés a Lomtárba…</b> (<kbd>Delete</kbd>): előtte mindig rákérdez. A Lomtárból minden visszaállítható. Ahol nincs Lomtár, például a legtöbb kártyán, ott a fotó a helyén marad.</li>
+</ul>
+<h3>A fényképezőgép JPEG-fájljainak elkülönítése</h3>
+<p>Ha a fényképezőgéped minden RAW fotó mellé JPEG-et is ment, kattints a mappára a jobb gombbal, és válaszd a <b>JPEG-ek elkülönítése…</b> lehetőséget. A JPEG-ek egy „JPEG” nevű almappába kerülnek. Amelyikről nem biztos, hogy egy RAW fotóhoz tartozik, az a helyén marad. A RAW nélküli JPEG-eket megnézheted, csillagozhatod és áthelyezheted, de nem szerkesztheted.</p>
+
+<h2 id="import">Importálás fényképezőgépről vagy kártyáról</h2>
+<ol>
+<li>Kapcsold be a fényképezőgépet, és csatlakoztasd a kábellel, vagy tedd be a kártyát. A gépben a Wi-Fi legyen kikapcsolva.</li>
+<li>Kattints fent az importálás gombjára, vagy nyomd meg a <kbd>Ctrl+I</kbd> billentyűket.</li>
+<li>A <b>Hová</b> mellett válaszd ki az összes fotódat tartalmazó mappát. Ebben minden nap saját mappát kap, például <code>2020/2020_08_01</code>.</li>
+<li>Vedd ki a pipát azoknál a napoknál, amelyekre nincs szükséged. Egy nap nyilára kattintva a fotóit is látod, és egyenként is kihagyhatod őket.</li>
+<li>Kattints az <b>importálás</b> gombjára. Utána a galéria az új fotókat mutatja, több nap fotóit együtt. Ha közben dolgoznál, válaszd a <b>Folytatás a háttérben</b> gombot: a fenti gomb mutatja, hol tart, és a végén egy üzenetből nyithatod meg az új fotókat.</li>
+</ol>
+<figure><img src="pictures/hu/import.jpg" width="1125" height="920" alt="Az importálás ablaka egy nap fotóival, kettőnél nincs pipa"><figcaption>Ezen a napon két fotónál nincs pipa, ezek nem lesznek átmásolva.</figcaption></figure>
+<h3>Mi számít már importáltnak?</h3>
+<p>A Phausis csak az új fotókat ajánlja fel. Minden átmásolt fájl nevét, méretét és idejét megjegyzi. Ezért azt a fotót, amelyet importálás után áthelyeztél vagy töröltél, nem kínálja fel újra. Azokat a fájlokat is kihagyja, amelyek már ott vannak a napjuk mappájában.</p>
+<p>Elvesztek olyan fotóid, amelyek még megvannak a fényképezőgépen vagy a kártyán? Kapcsold be <b>A mappából hiányzó fotók újbóli felajánlása</b> beállítást, és pipáld ki a hiányzó napokat vagy fotókat. Az áthelyezett és átnevezett fotók is megjelennek itt.</p>
+<p>Ha eddig más módon másoltad át a fotóidat, kattints egyszer a <b>Fotóim beolvasása</b> gombra. A Phausis ekkor átnézi a mappádat, és tudni fogja, mely fotóid vannak már meg. A <b>Megjelölés importáltként</b> gombbal azokat jelölheted meg, amelyekre egyáltalán nincs szükséged: ezeket többé nem ajánlja fel.</p>
+<h3>Mielőtt formázod a kártyát</h3>
+<p>A program minden másolatot visszaolvas, és összehasonlít azzal, ami a fényképezőgépről érkezett. A gépen és a kártyán semmit sem módosít és nem is töröl. Ennek ellenére <b>nézd meg az importált fotókat, mielőtt formázod a kártyát</b>, és ellenőrizd a fájlok számát is: a videókat csak akkor másolja át, ha bekapcsolod, az egyéb fájlokat pedig soha.</p>
+<p>A fájlok neve és a fotók készítésének dátuma ugyanaz marad. Csak Androidon, az általad kiválasztott mappában lesz a fájl „módosítás” dátuma a másolás napja.</p>
+<p class="note">Az importálás új ebben a bétaverzióban, és eddig egyetlen valódi géppel, egy Canon EOS 77D-vel próbáltuk ki, Linuxon. Más gépeket és kártyákat csak szimuláltunk. Tartsd meg a kártya tartalmát, amíg a számítógépen meg nem nézted a fotóidat.</p>
+
+<h2 id="develop">Egy fotó kidolgozása</h2>
+<figure class="panel"><img src="pictures/hu/panel.jpg" width="386" height="1654" alt="A panel a szakaszaival, a profiltól a részletekig"></figure>
+<p>A jobb oldali panel a szokásos sorrendet követi, ezért egyszerűen haladhatsz fentről lefelé. Semmit sem kötelező használni, és bármelyik szakaszhoz bármikor visszatérhetsz.</p>
+<p>Ha duplán kattintasz egy csúszkára, visszaáll az alapértéke, a számra kattintva pedig be is írhatod az értéket. Egy szakasz a nevére kattintva becsukható, a jobb gombbal pedig feljebb vagy lejjebb helyezhető.</p>
+<h3>Profil</h3>
+<p>A profil határozza meg, milyenek a színek kiinduláskor. <a href="#cameras">Néhány fényképezőgéphez</a> van legalább egy olyan, amely a gép saját JPEG-jeire hasonlít. A többinél <b>Beépített</b> a neve.</p>
+<p>A legtöbb DNG-fájlnál van <b>Természetes</b> is: ugyanazok a színek tónusgörbe nélkül, ezért lágyabb és kevésbé kontrasztos. A Samsung telefonok Pro módjában készült fotók ezzel indulnak.</p>
+<p class="tip">A profilt válaszd ki először, mert az egész fotó fényerejét és színeit megváltoztatja.</p>
+<h3 id="learn-look">A fényképezőgéped színvilágának megtanulása</h3>
+<p>A Phausis a saját RAW fotóidból is megtanulhatja a géped színeit: összeveti őket azokkal a képekkel, amelyeket a gép mentett a fájlokba. A fotókat csak olvassa, és semmi sem hagyja el a számítógépedet.</p>
+<ol>
+<li>Válaszd a profilok listájának végén <b>A fényképezőgép színvilágának megtanulása…</b> pontot, vagy nyisd meg a beállítások <b>Általános</b> lapján.</li>
+<li>Válassz mappát, majd fényképezőgépet és képstílust. Legalább 3 különböző téma kell, de 10 vagy több jobb: kint és bent, kék ég, zöld növények, emberek, élénk színek. Fujifilm X-Trans gépekkel és DNG-fájlokkal még nem megy.</li>
+<li>Kattints az <b>Indítás</b> gombra. Egy-két percig tart, és bármikor leállíthatod.</li>
+<li>Hasonlítsd össze a képeket, és dönts. Az eltérés azt mutatja, milyen messze van a színvilág a gép képeitől: 3 alatt jó, 6 fölött pedig a program elutasítja.</li>
+</ol>
+<p>A <b>Használat az új fotókhoz</b> gomb után a gép ilyen képstílusú, még nem szerkesztett fotói ezzel a színvilággal indulnak. A már szerkesztett fotóid nem változnak. A beállításokban a <b>Saját színvilágok</b> között kikapcsolhatod, átnevezheted vagy törölheted őket, másolatot menthetsz, vagy fájlból is hozzáadhatsz egyet.</p>
+<h3>Fehéregyensúly</h3>
+<p>Ettől lesz a fehér valóban fehér. Az <b>Auto</b> a fotó alapján becsüli meg. A <b>Pipetta</b> gombbal (<kbd>W</kbd>) kattints valamire, aminek szürkének vagy fehérnek kellene lennie, például egy falra vagy papírra.</p>
+<p class="tip">Egy esti fotó maradhat meleg színű. Ha az <b>Auto</b> eredménye túl hideg, térj vissza a <b>Felvétel szerint</b> beállításhoz.</p>
+<h3>Fény</h3>
+<p>Az <b>Expozíció</b> az egész fotót változtatja. A <b>Csúcsfények</b> és az <b>Árnyékok</b> csak a világos vagy a sötét részeket, a <b>Fehérek</b> és a <b>Feketék</b> pedig a két szélső tartományt. A <b>Kontraszt</b> távolabb viszi egymástól a világosat és a sötétet. A <b>Csúcsfények javítása</b> alapból be van kapcsolva: megbecsüli azoknak a kis helyeknek a színét, ahol túl sok fény érte az érzékelőt.</p>
+<p class="tip">Először a fotó legfontosabb részéhez, például egy archoz állítsd be az expozíciót. Utána a <b>Csúcsfények</b> csúszkával hozd vissza az eget.</p>
+<h3>Hisztogram és tónusgörbe</h3>
+<p>A felső hisztogram azt mutatja, mennyi a képen a sötét (balra) és a világos (jobbra) rész. Az alatta lévő számokból látod, mekkora részen vesztek el a részletek. A <b>Bebukás, kiégés</b> gomb (<kbd>J</kbd>) megjelöli ezeket a helyeket a fotón: a kék túl sötét, a piros túl világos.</p>
+<p>A <b>tónusgörbe</b> a finomabb munkához való, és először be van csukva. Kattintással új pontot adsz hozzá, felfelé húzva világosítasz, lefelé húzva sötétítesz. A mögötte lévő szürke alakzat mutatja, milyen tónusok vannak a fotón.</p>
+<p class="tip">Egy kis mélységhez húzz bal oldalt egy pontot kissé lefelé, jobb oldalt egyet kissé felfelé, ahogy a képen látod.</p>
+<h3>Szín</h3>
+<p>Az <b>Élénkség</b> főleg a fakó színeket erősíti, és kíméli a bőrszínt. A <b>Telítettség</b> minden színt egyformán változtat.</p>
+<p class="tip">A −100-as <b>Telítettség</b> fekete-fehér fotót ad.</p>
+<h3>Részletek</h3>
+<p>Az <b>Élesítés</b> és a <b>Zajcsökkentés</b> eleve a fotóhoz és az ISO-értékéhez igazodik. Akkor változtass rajtuk, ha a fotó túl lágy vagy túl szemcsés.</p>
+<p class="tip">Mindkettőt 100%-on ítéld meg: dupla kattintás a fotóra vált a 100% és a teljes fotó között. Vagy tartsd lenyomva a <kbd>Shift</kbd> billentyűt, és húzz keretet a részlet köré, amelyet nagyobban szeretnél látni.</p>
+<h3>Objektív</h3>
+<p>A <b>Színes szélek</b> az élek menti vékony színes csíkokat tünteti el, a <b>Torzítás</b> kiegyenesíti a meghajlott vonalakat, a <b>Sötét sarkok</b> pedig kivilágosítja a sarkokat. Az adatok a fotóból vagy egy objektívlistából származnak, a színes széleket a program magán a fotón is meg tudja mérni. Ha azt látod, hogy „Nincs adat az objektívhez”, ott nem történik javítás.</p>
+<p class="tip">Ehhez ritkán kell hozzányúlni. Ha tetszik a sötétebb szél, kapcsold ki a <b>Sötét sarkok</b> javítását.</p>
+<h3>Vágás és kiegyenesítés</h3>
+<p>Nyomd meg a <kbd>C</kbd> billentyűt, vagy kattints a panel felett a <b>Vágás</b> gombra. Húzd a sarkokat, válassz képarányt, és a csúszkával egyenesítsd ki a fotót. Az <kbd>Enter</kbd> alkalmazza, az <kbd>Esc</kbd> elveti. Semmi sem vész el: ha újra megnyitod az eszközt, ott a teljes fotó.</p>
+<figure><img src="pictures/hu/crop.jpg" width="1600" height="1000" alt="A vágás eszköze, a keret egy ház körül"></figure>
+<h3>Foltok</h3>
+<p>Az érzékelőre került por kis sötét foltként látszik, leginkább az égen. Nyomd meg a <kbd>Q</kbd> billentyűt, és kattints a foltokra. Mindegyiket egy közeli részlet takarja el. A kör méretét a görgő változtatja, és mindkét kör elhúzható. A <kbd>H</kbd> elrejti őket.</p>
+<p class="tip">Dolgozz 100%-on, és a kis áttekintő képpel (<kbd>M</kbd>) mozogj a fotón. Kis foltokhoz való, nem emberekhez vagy vezetékekhez.</p>
+<h3>Előtte és utána</h3>
+<p>Az <kbd>Y</kbd> a módosítások előtti fotót mutatja. A <kbd>Shift+Y</kbd> mindkét oldalt egyszerre, elhúzható vonallal. Mindkettőnek van gombja a fotó alatt.</p>
+<figure><img src="pictures/hu/compare.jpg" width="1600" height="1000" alt="Ugyanaz a táj, balra a módosítások előtt, jobbra utánuk"></figure>
+<h3>Ugyanez más fotókra</h3>
+<p>Nyomd meg a <kbd>Ctrl+C</kbd> billentyűket a kész fotón, jelölj ki másokat a galériában, és nyomd meg a <kbd>Ctrl+V</kbd> billentyűket. A vágás, a forgatás és a foltok kimaradnak. A <kbd>Ctrl+Shift+V</kbd> után kiválaszthatod, mi kerüljön át.</p>
+<p>Ha később is kell ez a megjelenés, mentsd el <b>stílusként</b>: kattints fent a könyvjelzőre, és válaszd a <b>Mentés stílusként…</b> lehetőséget.</p>
+<p class="tip">A fehéregyensúlyt hagyd ki a stílusból, ahogy a Phausis is javasolja. Az az adott fotó fényéhez tartozik.</p>
+<h3>Visszavonás</h3>
+<p>A <kbd>Ctrl+Z</kbd> egyenként vonja vissza a lépéseket, a <kbd>Ctrl+Y</kbd> megismétli őket. Fent az <b>Alaphelyzet</b> gomb minden módosítást töröl, visszavonással pedig visszahozhatod őket.</p>
+<p>A visszavonás melletti óra (<kbd>Ctrl+H</kbd>) felsorolja a fotó összes lépését, elöl a legújabbat. Kattints az egyikre, és a fotó az akkori állapotát mutatja. A lista nyitva marad, így többet is kipróbálhatsz. A visszavont lépések szürkék, és csak akkor vesznek el, ha utána módosítasz valamit. Az utolsó sor az eredeti fotó. Az „AI” felirat az AI-programok lépéseit jelöli.</p>
+
+<h2 id="export">Exportálás</h2>
+<p>Ha elküldenéd, kinyomtatnád vagy megosztanád a fotót, exportáld a <kbd>Ctrl+E</kbd> billentyűkkel. A galériában ez az összes kijelölt fotóra egyszerre működik.</p>
+<figure class="dialog"><img src="pictures/hu/export.jpg" width="575" height="548" alt="Az exportálás ablaka: mappa, méret, fájltípus és minőség"></figure>
+<ul>
+<li><b>Mappa:</b> a fájlok a fotó melletti „Export” almappába kerülnek, hacsak nem választasz másikat. Androidos táblagépen a „Pictures/Phausis” mappába kerülnek, és a <b>Megosztás</b> gomb egy másik alkalmazásnak is átadja őket.</li>
+<li><b>Méret:</b> nyomtatáshoz <b>Teljes méret</b>. Küldéshez többnyire elég a 2048 képpont. A szám a hosszabbik oldal, és a kisebb fotókat nem nagyítja fel.</li>
+<li><b>Fájltípus:</b> szinte mindenhez <b>JPEG</b>. A <b>TIFF, 16 bites</b> csak akkor kell, ha másik programban szerkesztenéd tovább, mert ezek a fájlok nagyon nagyok.</li>
+<li><b>Meglévő fájlok:</b> <b>Megtartás</b> esetén a második exportált fájl neve „IMG_1234 (2).jpg” lesz. A <b>Korábbi exportok cseréje</b> csak azokat a fájlokat cseréli le, amelyeket a Phausis készített, és azóta senki sem változtatott meg.</li>
+</ul>
+<p>Az exportált fotók színtere sRGB. Erre számítanak a telefonok, a böngészők és a fotólaborok.</p>
+
+<h2 id="screen">Színek a képernyőn</h2>
+<p>Az <b>Automatikus</b> lekérdezi a képernyő színeit, és a legtöbb esetben megfelelő. Válaszd a <b>Normál (sRGB)</b> lehetőséget, ha a fotók fakók a Phausisban, és a <b>Széles színterű</b> lehetőséget, ha túl élénkek, az arcok pedig narancsvörösek. A képernyőt ábrázoló gomb a galéria jobb alsó sarkában van, és a választás csak azt befolyásolja, amit látsz, az exportált fotót soha.</p>
+
+<h2 id="settings">Beállítások</h2>
+<p>Kattints jobbra fent a fogaskerékre, vagy nyomd meg a <kbd>Ctrl+,</kbd> billentyűket. Minden változtatás azonnal érvényes.</p>
+<ul>
+<li>Az <b>Általános</b> lapon van a nyelv, az <a href="#updates">új verziók keresése</a>, a képernyő színei, több grafikus chip esetén a használt chip, a szerkesztő részeinek sorrendje, <a href="#learn-look">a géped színvilága</a> és a teljes képernyő. Az ujjakhoz való elrendezésben itt van a <b>Megfogás ujjal</b> is: ennyi ideig kell az ujjadat egy csúszkán, a tónusgörbe egy pontján, a vágás keretén, egy folton vagy az összehasonlítás vonalán tartanod, hogy finoman mozgathasd. Ha az ujjad rögtön elindul, nem kell várnod.</li>
+<li>A <b>Billentyűk</b> lapon látod, melyik billentyű mit csinál. Kattints egy műveletre, és nyomd meg azt a billentyűt, amelyiket szeretnéd. Ha már egy másik művelethez tartozik, a Phausis megmondja, melyikhez, és megkérdezi, elveheti-e onnan. Egyet vagy az összeset vissza is állíthatod az alapértelmezettre.</li>
+<li>A <b>Névjegy</b> lapon van a verzió, a licencek és azoknak a fotósoknak a neve, akiknek a képeiből a fényképezőgépek színei készültek.</li>
+</ul>
+
+<h3 id="updates">Új verziók</h3>
+<p>A telepített Phausis egyszer megkérdezi, kereshet-e új verziót. Amelyik példányban nincs ilyen beállítás, az sosem keres. Amíg nem mondasz igent, magától nem keres. Utána naponta legfeljebb egyszer beolvas egy kis fájlt a GitHubról, és szól, ha van újabb verzió. Egy gomb megnyitja az új verzió oldalát a böngészőben, a Phausis magától semmit sem tölt le és nem telepít.</p>
+<p>A kérésben nincsenek fotók, nevek vagy beállítások. A GitHub a kapcsolatod internetcímét (IP-címét) látja, mint bármelyik weboldalnál. Kikapcsolni a beállítások <b>Általános</b> lapján lehet, az <b>Új verziók keresése</b> kapcsolóval. Mellette a <b>Keresés most</b> egyszer keres, kikapcsolt állapotban is.</p>
+
+<h2 id="tablet">Androidos tableten</h2>
+<p class="note">Az androidos Phausis is <b>béta</b>, mint a többi. Eddig egy Xiaomi Pad 8 Prón, egy Galaxy S25-ön és egy Galaxy S10e-n próbáltuk ki. Android 12 és Vulkan 1.1-et támogató grafikus chip kell hozzá. Tabletre készült. Telefonon is használható, de a saját kis képernyőjén kevés a hely.</p>
+<p>Ugyanaz a program ugyanazokkal az eszközökkel, de az elrendezése ujjakhoz készült. Amikor megnyitsz egy mappát, az Android megkérdezi, hogy a Phausis használhatja-e. A módosítások itt is a fotóid mellé kerülnek, ezért másolatokkal kezdd.</p>
+<ul>
+<li><b>Galéria:</b> koppintásra egy fotó nagyban jelenik meg. Ha hosszan nyomod, kijelölöd, a többit pedig egy-egy koppintással adhatod hozzá. Alul látod, mit tehetsz velük.</li>
+<li><b>Egy fotó nagyban:</b> húzd el oldalra a fotót a következőhöz. A filmszalagot az ujjaddal görgetheted, közben a nagy fotó nem változik, és koppintással választasz. A fölötte lévő csúszka állítja a méretét, külön az álló és a fekvő tablethez.</li>
+<li><b>Nagyítás:</b> két ujjal vagy dupla koppintással. A felső gomb mutatja a nagyítást, és visszavisz a teljes fotóhoz.</li>
+<li><b>Szerkesztés:</b> az eszközök nevei a képernyő szélén vannak. Egy koppintás megnyitja, egy második bezárja őket. A csúszkát a sorában bárhol húzhatod, dupla koppintásra visszaáll.</li>
+<li>A <b>Vissza</b> mindig egy lépést megy vissza, az Android kézmozdulatával is.</li>
+<li><b>Exportálás:</b> a fotók a „Pictures/Phausis” mappába kerülnek. A <b>Megosztás</b> átadja őket egy másik alkalmazásnak.</li>
+</ul>
+<figure><img src="pictures/hu/tablet_editor.jpg" width="1746" height="1166" alt="A szerkesztő tableten, szélén az eszközök neveivel"></figure>
+<figure class="dialog"><img src="pictures/hu/tablet_large.jpg" width="1166" height="1746" alt="Egy fotó nagyban álló tableten, alatta a filmszalag, a zászlók és a csillagok"></figure>
+<p>Billentyűzettel és egérrel átválthatsz a számítógépes elrendezésre: a beállítások <b>Általános</b> lapján az <b>Elrendezés</b> legyen <b>Számítógéphez</b>. Az <b>Ujjakhoz</b> visszahozza a másikat. Külső monitoron is működik, ezt a Xiaomi Pad 8 Próval és a Galaxy S25-tel próbáltuk.</p>
+<p>Az alkalmazás nem keres új verziókat. Mielőtt eltávolítod, <a href="#backup">készíts biztonsági mentést</a>, mert az Android az alkalmazás beállításait és stílusait is törli vele.</p>
+
+<h2 id="linux">Linuxon</h2>
+<p>A Phausishoz Ubuntu 24.04 vagy legalább ilyen friss disztribúció és Vulkan 1.2-t támogató videokártya vagy grafikus chip kell. A telepítéshez nyiss egy terminált a letöltött fájl mappájában:</p>
+<p><code>sh Phausis-VERSION-linux-x64.sh</code></p>
+<p>A VERSION helyére a fájlod verzióját írd. A Phausis csak neked települ, a <code>~/.local/opt/phausis</code> mappába, és bekerül a programok menüjébe. Rendszergazdai jog nem kell hozzá. Új verziónál ugyanígy futtasd az új fájlt. Az eltávolításhoz futtasd a <code>sh ~/.local/opt/phausis/uninstall.sh</code> parancsot, a <code>--purge</code> kapcsolóval pedig a beállításokat, a naplókat és a gyorsítótárakat is törli.</p>
+<p>A fényképezőgép akkor jelenik meg az importálásnál, ha az asztali környezeted meg tudja nyitni, ahogy a KDE és a GNOME általában. Ha nem jelenik meg, tedd a kártyát kártyaolvasóba.</p>
+
+<h2 id="ai">AI-programok</h2>
+<p>A számítógépeden futó AI-program is rendezheti és szerkesztheti a fotóidat a Phausis segítségével, ha támogatja az MCP-t, amely az ilyen programok összekötésének egyik elterjedt módja. <b>Semmi sincs összekötve, amíg te magad meg nem teszed,</b> és az AI-program akkor is csak azokat a mappákat éri el, amelyeket engedélyezel. A lépéseket a program mappájában lévő <code>connect-ai-programs.txt</code> írja le (angolul).</p>
+<p>Zárd be a Phausis ablakát, mielőtt egy AI-program használná: egyszerre csak az egyikük dolgozhat a módosításaiddal. Utána akár két percbe is telhet, mire az ablak újra megnyitható.</p>
+
+<h2 id="keys">Billentyűk</h2>
+<p>Ezek az alapértelmezett billentyűk. Ha változtattál rajtuk, a beállításokban a sajátjaidat látod.</p>
+<div class="table">
+<h3>Mindenhol</h3>
+<table class="keys">
+<tr data-actions="open_folder"><td><kbd>Ctrl+O</kbd></td><td>Mappa megnyitása</td></tr>
+<tr data-actions="open_photo"><td><kbd>Ctrl+Shift+O</kbd></td><td>Fotó megnyitása</td></tr>
+<tr data-actions="import"><td><kbd>Ctrl+I</kbd></td><td>Importálás fényképezőgépről, kártyáról vagy mappából</td></tr>
+<tr data-actions="export"><td><kbd>Ctrl+E</kbd></td><td>Exportálás</td></tr>
+<tr data-actions="show_gallery show_editor"><td><kbd>G</kbd> <kbd>E</kbd></td><td>Galéria, szerkesztő</td></tr>
+<tr data-actions="undo redo"><td><kbd>Ctrl+Z</kbd> <kbd>Ctrl+Y</kbd> <kbd>Ctrl+Shift+Z</kbd></td><td>Visszavonás, ismétlés (kétféleképpen)</td></tr>
+<tr data-actions="copy_settings paste_settings choose_settings"><td><kbd>Ctrl+C</kbd> <kbd>Ctrl+V</kbd> <kbd>Ctrl+Shift+V</kbd></td><td>Beállítások másolása, beillesztése, beillesztés választással</td></tr>
+<tr data-actions="rate_0 rate_1 rate_2 rate_3 rate_4 rate_5"><td><kbd>0</kbd> <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> <kbd>5</kbd></td><td>Nincs csillag, egy–öt csillag</td></tr>
+<tr data-actions="pick reject unflag"><td><kbd>P</kbd> <kbd>X</kbd> <kbd>U</kbd></td><td>Kiválasztott, elutasított, jelölés törlése</td></tr>
+<tr data-actions="rename"><td><kbd>F2</kbd></td><td>Átnevezés</td></tr>
+<tr data-actions="recycle"><td><kbd>Delete</kbd></td><td>Áthelyezés a Lomtárba; a Foltok eszközben a kijelölt kör törlése; egymás mellett csak kivétel a nézetből</td></tr>
+<tr data-actions="search"><td><kbd>Ctrl+F</kbd></td><td>Keresés fájlnévre</td></tr>
+<tr data-actions="new_folder"><td><kbd>Ctrl+Shift+N</kbd></td><td>Új mappa</td></tr>
+<tr data-actions="menu"><td><kbd>Menu</kbd> <kbd>Shift+F10</kbd></td><td>Menü, mint a jobb gombbal</td></tr>
+<tr data-actions="full_screen"><td><kbd>F11</kbd></td><td>Teljes képernyő</td></tr>
+<tr data-actions="settings"><td><kbd>Ctrl+,</kbd></td><td>Beállítások</td></tr>
+<tr data-actions="open_manual"><td><kbd>F1</kbd></td><td>Ez az útmutató</td></tr>
+<tr data-actions="cancel"><td><kbd>Esc</kbd></td><td>Mégse, bezárás vagy a kijelölés megszüntetése</td></tr>
+</table>
+<h3>Galéria</h3>
+<table class="keys">
+<tr data-actions="open_selected"><td><kbd>Enter</kbd></td><td>A kijelölt fotó vagy mappa megnyitása</td></tr>
+<tr data-actions="large_view"><td><kbd>Space</kbd></td><td>A fotó megtekintése nagyban, majd vissza</td></tr>
+<tr data-actions="large_previous large_next large_first large_last"><td><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> <kbd>Home</kbd> <kbd>End</kbd></td><td>Nagyban: előző fotó (két billentyű), következő fotó (két billentyű), első, utolsó</td></tr>
+<tr data-actions="large_zoom"><td><kbd>Z</kbd></td><td>Nagyban: 100% és vissza</td></tr>
+<tr data-actions="toggle_filmstrip"><td><kbd>F</kbd></td><td>Nagyban: a filmszalag megjelenítése vagy elrejtése</td></tr>
+<tr data-actions="side_by_side"><td><kbd>C</kbd></td><td>Fotók egymás mellett, majd vissza</td></tr>
+<tr data-actions="beside_left beside_right"><td><kbd>←</kbd> <kbd>→</kbd></td><td>Egymás mellett: a bal vagy a jobb oldali fotó legyen az aktív</td></tr>
+<tr data-actions="beside_previous beside_next"><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Egymás mellett: másik fotó az aktív helyére</td></tr>
+<tr data-actions="beside_zoom"><td><kbd>Z</kbd></td><td>Egymás mellett: 100% és vissza</td></tr>
+<tr data-actions="toggle_group"><td><kbd>B</kbd></td><td>Csoport megnyitása vagy bezárása</td></tr>
+<tr data-actions="open_parent"><td><kbd>Backspace</kbd></td><td>A befoglaló mappa megnyitása</td></tr>
+<tr data-actions="go_left go_right go_up go_down go_page_up go_page_down go_first go_last"><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>Page Up</kbd> <kbd>Page Down</kbd> <kbd>Home</kbd> <kbd>End</kbd></td><td>Ugrás másik fotóra vagy mappára</td></tr>
+<tr data-actions="select_left select_right select_up select_down select_page_up select_page_down select_first select_last"><td><kbd>Shift+←</kbd> <kbd>Shift+→</kbd> <kbd>Shift+↑</kbd> <kbd>Shift+↓</kbd> <kbd>Shift+Page Up</kbd> <kbd>Shift+Page Down</kbd> <kbd>Shift+Home</kbd> <kbd>Shift+End</kbd></td><td>Kijelölés odáig</td></tr>
+<tr data-actions="select_all"><td><kbd>Ctrl+A</kbd></td><td>Összes kijelölése</td></tr>
+<tr data-actions="toggle_folders toggle_info"><td><kbd>Ctrl+B</kbd> <kbd>I</kbd></td><td>A mappák, illetve a fotó adatainak megjelenítése vagy elrejtése</td></tr>
+</table>
+<h3>Szerkesztő</h3>
+<table class="keys">
+<tr data-actions="previous next"><td><kbd>←</kbd> <kbd>→</kbd></td><td>Előző fotó, következő fotó</td></tr>
+<tr data-actions="zoom_fit zoom_full toggle_zoom"><td><kbd>Ctrl+0</kbd> <kbd>Ctrl+1</kbd> <kbd>Z</kbd></td><td>Teljes fotó, 100%, váltás a kettő között</td></tr>
+<tr data-actions="toggle_map"><td><kbd>M</kbd></td><td>Kis áttekintő kép nagyításkor, nagy nézetben és egymás mellett is</td></tr>
+<tr data-actions="mark_clipping"><td><kbd>J</kbd></td><td>A bebukott és kiégett részek jelölése</td></tr>
+<tr data-actions="show_history"><td><kbd>Ctrl+H</kbd></td><td>A lépések listája</td></tr>
+<tr data-actions="show_before compare"><td><kbd>Y</kbd> <kbd>\</kbd> <kbd>Shift+Y</kbd></td><td>Módosítások előtt (két billentyű), összehasonlítás vonallal</td></tr>
+<tr data-actions="pick_white_balance"><td><kbd>W</kbd></td><td>Fehéregyensúly pipettával</td></tr>
+<tr data-actions="toggle_crop finish_crop"><td><kbd>C</kbd> <kbd>Enter</kbd></td><td>Vágás, a vágás alkalmazása</td></tr>
+<tr data-actions="turn_left turn_right"><td><kbd>Shift+R</kbd> <kbd>R</kbd></td><td>Forgatás balra, jobbra</td></tr>
+<tr data-actions="toggle_spots toggle_circles"><td><kbd>Q</kbd> <kbd>H</kbd></td><td>Foltok, a körök megjelenítése vagy elrejtése</td></tr>
+</table>
+</div>
+<h3>Egérrel</h3>
+<div class="table">
+<table class="keys">
+<tr><td>Dupla kattintás egy fotóra a galériában</td><td>Megnyitás szerkesztésre</td></tr>
+<tr><td>Húzás egy üres helyről a galériában</td><td>Fotók kijelölése kerettel, a <kbd>Ctrl</kbd> billentyűvel a már kijelöltek mellé</td></tr>
+<tr><td>Dupla kattintás egy mappára a galériában</td><td>A fotóinak megjelenítése</td></tr>
+<tr><td>Dupla kattintás a fotóra a szerkesztőben</td><td>Váltás a teljes fotó és a 100% között</td></tr>
+<tr><td>Görgő a fotón</td><td>Nagyítás és kicsinyítés</td></tr>
+<tr><td><kbd>Shift</kbd>+húzás a fotón</td><td>A keretbe foglalt részlet nagyítása (vágás közben nem)</td></tr>
+<tr><td>Dupla kattintás egy csúszkára</td><td>Vissza az alapértékre</td></tr>
+<tr><td>Jobb gomb</td><td>A fotók, a mappák és a panel szakaszainak menüje</td></tr>
+</table>
+</div>
+
+<h2 id="cameras">Támogatott fényképezőgépek</h2>
+<p>A Phausis a CR2, CR3, NEF, ARW, ORF, ORI, PEF, RAF, RW2, RWL és DNG végű RAW fájlokat nyitja meg, de nem minden fényképezőgépét. A legegyszerűbb próba, ha megnyitsz egy mappát a saját fotóiddal. A nem támogatott fotón a „Nem olvasható” felirat látszik, és a fájl nem változik.</p>
+<div class="table">
+<table class="cameras">
+<tr><th>Canon CR3</th><td>Ez a 29 fényképezőgép: EOS R, Ra, RP, R1, R3, R5, R5 C, R5 Mark II, R6, R6 Mark II, R6 Mark III, R7, R8, R10, R50, R50 V, R100; EOS 90D, 250D (Rebel SL3, Kiss X10, 200D Mark II), 850D (Rebel T8i, Kiss X10i), EOS-1D X Mark III; EOS M50 (Kiss M), M50 Mark II (Kiss M2), M6 Mark II, M200; PowerShot G5 X Mark II, G7 X Mark III, SX70 HS, V1. Az újabb gépek fotói közelítő színekkel nyílnak meg, hacsak nem új módon tárolják a fájljaikat.</td></tr>
+<tr><th>Canon CR2</th><td><b>Megnyílik:</b> EOS 5D, 5D Mark II, 5D Mark III, 5D Mark IV, 5DS, 5DS R, 6D, 6D Mark II, 7D, 7D Mark II; EOS 30D, 40D, 50D, 60D, 70D, 77D (9000D), 80D; EOS 100D (Rebel SL1), 200D (Rebel SL2), 400D (Rebel XTi), 450D (Rebel XSi), 500D (Rebel T1i), 550D (Rebel T2i), 600D (Rebel T3i), 650D (Rebel T4i), 700D (Rebel T5i), 750D (Rebel T6i), 760D (Rebel T6s), 800D (Rebel T7i), 1000D (Rebel XS), 1100D (Rebel T3), 1200D (Rebel T5), 1300D (Rebel T6), 2000D (Rebel T7), 4000D (Rebel T100); EOS-1D Mark II N, 1D Mark IV, 1D X, 1D X Mark II; EOS M, M2, M3, M5, M6, M10, M100; PowerShot G1 X, G1 X Mark II, G1 X Mark III, G3 X, G5 X, G7 X, G7 X Mark II, G9 X, G9 X Mark II, G11, G12, G15, G16, S95, S100, S110, S120, SX50 HS, SX60 HS.<br><b>Nem nyílik meg:</b> EOS 20D, 350D (Rebel XT), EOS-1D Mark II, 1D Mark III, 1Ds Mark III, PowerShot G9, valamint a CHDK kiegészítővel készült fájlok.</td></tr>
+<tr><th>Nikon NEF</th><td>Ez a 81 fényképezőgép: Z 5, Z5II, Z 6, Z 6II, Z6III, Z 7, Z 7II, Z 8, Z 9, Z 30, Z 50, Z50II, Z f, Z fc, ZR; D1H, D2H, D2Hs, D2X, D2Xs, D3, D3S, D3X, D4, D4S, D5, D6, Df; D40, D40X, D50, D60, D70, D70s, D80, D90, D100, D200, D300, D300S, D500, D600, D610, D700, D750, D780, D800, D800E, D810, D810A, D850; D3000, D3100, D3200, D3300, D3400, D3500, D5000, D5100, D5200, D5300, D5500, D5600, D7000, D7100, D7200, D7500; Nikon 1 AW1, J1, J2, J3, J4, J5, S1, S2, V1, V2, V3; Coolpix A, Coolpix 8400, Coolpix 8800. Az újabb gépek fotói közelítő színekkel nyílnak meg, hacsak nem új módon tárolják a fájljaikat.</td></tr>
+<tr><th>Sony ARW</th><td>Nem listától függ, hanem attól, hogyan készült a fájl. Az α, NEX, RX és ZV gépek fájljait többnyire felismeri, tömörítetlenül és tömörítve is. A NEX-3 és a régi tükörreflexes gépek, például az α200 és az α900 fájljai nem nyílnak meg, és a csökkentett méretű, veszteségmentesen tömörített fájlok sem.</td></tr>
+<tr><th>Olympus és OM System ORF</th><td>Ez is a fájltól függ. A legtöbb gép fájljait felismeri az E-10-től az OM-1-ig, a nagy felbontású felvételeket és azok egyes képeit (ORI) is.</td></tr>
+<tr><th>Pentax PEF</th><td>Ezek a fényképezőgépek: *ist D, *ist DS, *ist DS2, *ist DL, *ist DL2; K100D, K100D Super, K110D, K10D, K20D, K200D, K-m (K2000); K-x, K-r, K-7, K-5, K-5 II, K-5 IIs, K-3, K-3 II, K-3 Mark III, K-70, KF, KP, K-S1, K-S2, K-1, K-1 Mark II; 645D, 645Z; Samsung GX-1S, GX-1L. A Pixel Shift felvételeknek az első képe látszik. A K-3 Mark III Monochrome fájljai nem nyílnak meg.</td></tr>
+<tr><th>Fujifilm RAF</th><td><b>Megnyílik:</b> ezeknek a gépeknek a fájljai: X-Pro1, X-Pro2, X-Pro3; X-E1, X-E2, X-E2S, X-E3, X-E4, X-E5; X-T1, X-T2, X-T3, X-T4, X-T5, X-T10, X-T20, X-T30, X-T30 II, X-T30 III, X-T50; X-H1, X-H2, X-H2S; X-S10, X-S20; X-M1, X-M5; X100S, X100T, X100F, X100V, X100VI; X20, X30, X70, XQ1, XQ2; X-A1, X-A2, X-A3, X-A5, X-A7, X-A10, X-A20, X-T100, X-T200, XF10, FinePix X100 (az első); GFX 50S, 50R, 50S II, 100, 100S, 100S II, 100 II, 100RF; FinePix S1, SL1000. Mindegy, hogy a fájl tömörítetlen, veszteségmentesen tömörített vagy tömörített.<br><b>Nem nyílik meg:</b> a Super CCD vagy EXR érzékelős régebbi FinePix gépek, továbbá az X10, az X-S1 és az XF1 fájljai.</td></tr>
+<tr><th>Panasonic RW2, Leica RWL</th><td>Ezek a fényképezőgépek: Lumix G2, G3, G5, G6, G7 (G70), G9, G9 II, G10, G80 (G81, G85), G90 (G91, G95), G95D, G97, G100 (G110), G100D; GF1, GF2, GF6, GF7, GF8, GF10; GX1, GX7 Mark II (GX80, GX85), GX7 Mark III (GX9), GX8, GX800 (GX850, GX880); GM1, GM1S, GM5; GH1, GH2, GH3, GH4, GH5, GH5S, GH5 II, GH6, GH7; S1, S1H, S1R, S1 II, S1 IIE, S1R II, S5, S5 II, S5 IIX, S9; FZ28, FZ35 (FZ38), FZ45, FZ70, FZ80 (FZ82, FZ83), FZ100, FZ150, FZ200, FZ300 (FZ330), FZ1000, FZ1000 II, FZ2000 (FZ2500); LX3, LX7, LX10 (LX15), LX100, LX100 II; TZ60 (TZ61, ZS40), TZ70, TZ80 (TZ81, ZS60), TZ90 (TZ91), TZ95 (TZ96), TZ95D, TZ100 (TZ101, TZ110, ZS100, TX1), TZ200 (TZ202), TZ200D (ZS200D); LF1, FX150, CM1. Leica D-Lux 4, D-Lux 5, D-Lux 6, D-Lux (Typ 109), D-Lux 7; V-Lux 4, V-Lux 5, V-Lux (Typ 114); C (Typ 112), C-Lux. A fotó akkor is a teljes érzékelőt mutatja, ha a gépen más képarány volt beállítva. Az S1R II nagy felbontású módjában készült fotók nem nyílnak meg.</td></tr>
+<tr><th>DNG</th><td>Megnyílik, ha egy szokásos színes érzékelő eredeti adatait vagy egy másik program által már kiszámított, kész színeket tartalmaz (lineáris DNG). Lineáris DNG-nél nem érhető el a csúcsfények javítása. A fekete-fehér fényképezőgépek fájljai nem nyílnak meg.</td></tr>
+</table>
+</div>
+<h3>Ami biztosan nem nyílik meg</h3>
+<p>Minden más végződés, a Nikon <b>High Efficiency</b> tömörítésű fájljai, a Nikon Coolpix (NRW), a Nikon D1X és a Coolpix 5700, valamint a Canon és a Nikon kis méretű RAW fájljai (sRAW, mRAW, RAW S). A Canon C-RAW és a Nikon veszteségmentes tömörítése nem akadály.</p>
+<h3>Mennyire jók a színek?</h3>
+<ul>
+<li><b>A gép saját JPEG-jeihez hasonló színvilág</b> 12 fényképezőgéphez van. Jól ellenőrzött a Canon EOS 77D és 800D, a Sony α7 II és α7 III, valamint az OM System OM-1 esetében. <b>Ideiglenes</b>, vagyis kevés fotóból készült a Canon EOS 700D, a Sony α6300, α7 IV és α9 III, valamint az Olympus E-M10 Mark II, E-M1 Mark II és E-M1 Mark III esetében. A 77D-hez és a 800D-hez két ilyen színvilág van: a Semleges (Neutral) képstílussal készült fotó a „Neutral”, minden más az „Auto” színvilággal indul.</li>
+<li><b>Az összes többi gép</b> fotói a <b>Beépített</b> profillal indulnak. Ez a géptípus vagy a fájl színadatait használja. A színeknek jóknak kell lenniük, de a fotó eltérhet a fényképezőgép JPEG-jétől.</li>
+<li><b>Ha a Phausis nem ismeri a gépet,</b> a fotó a <b>Beépített (közelítő)</b> profillal indul, amely a gyártó többi gépe alapján készül, és erről üzenet is megjelenik. A világosság és a fehéregyensúly helyes, de a színek kissé eltérhetnek.</li>
+</ul>
+<h3>Mit próbáltunk ki?</h3>
+<p>Alaposan csak a Canon EOS 77D-t, több mint ezer fotóval. A többihez egy-egy mintafájl állt rendelkezésre: a CR3 és NEF fájlt készítő gépek közül körülbelül 45-höz, a CR2 fájlt készítők közül körülbelül 50-hez, a PEF fájlt készítők közül 13-hoz, a RAF fájlt készítők közül körülbelül 25-höz, az RW2 és RWL fájlt készítők közül 23-hoz, az ARW és ORF fájlt készítők közül néhányhoz. További 16, PEF fájlt, körülbelül 25, RAF fájlt és körülbelül 100, RW2 vagy RWL fájlt készítő gépnek csak a fájljai elejét olvastuk be. A CR2 fájlt készítő gépek közül az EOS-1D X-et és néhány PowerShotot, például a G3 X-et, a G5 X-et és a G9 X-et nem tudtuk teljes fotóval kipróbálni. A kompakt gépekhez, például a G7 X-hez és a G7 X Mark III-hoz olyan objektívjavítás kellene, amely a Phausisban nincs meg, ezért a fotóik a sarkok felé sötétek és torzak maradnak. A Panasonic és a Leica kompakt gépeinek fotói egyenesek, de a sarkaik sötétebbek maradhatnak, mint a gép JPEG képén.</p>
+
+<h2 id="help">Ha valami nem működik</h2>
+<h3>A Windows figyelmeztet a telepítőre</h3>
+<p>A telepítő nincs digitálisan aláírva, ezért a Windows azt írja, hogy megvédte a számítógépet. Kattints a <b>További információ</b>, majd a <b>Futtatás mindenképpen</b> gombra, de csak akkor, ha megbízható embertől kaptad a fájlt.</p>
+<h3>A Phausis nem indul el</h3>
+<p>A Phausishoz 64 bites Windows 10 vagy 11, kísérletképpen ARM-os Windows 11 (az <code>arm64-setup.exe</code> végű telepítővel) vagy pedig <a href="#linux">Linux</a>, és Vulkan 1.2-t támogató videokártya vagy grafikus chip kell. Ha egy ablakban a „Phausis cannot start” (nem indítható) szöveg jelenik meg, telepítsd a legújabb illesztőprogramot a gyártó (NVIDIA, AMD vagy Intel) oldaláról, és indítsd újra a számítógépet. A Phausist eddig NVIDIA GeForce GTX 1080 kártyás és Intel Arc Pro 140T chipes számítógépen próbáltuk ki, AMD-vel még nem. Ha épp egy AI-program használta a Phausist, zárd be, és várj két percet.</p>
+<h3>Egy fotó nem nyílik meg</h3>
+<p>Nézd meg, szerepel-e a fényképezőgéped a <a href="#cameras">fenti listában</a>. Ha igen, és a gép más fotói megnyílnak, a fájl valószínűleg sérült: másold át újra a kártyáról. Ha egyik sem nyílik meg, készíts hibajelentést a fotóval együtt, lásd lejjebb.</p>
+<h3>A fényképezőgép nem jelenik meg az importálásnál</h3>
+<p>Be van kapcsolva, és ki van kapcsolva benne a Wi-Fi? Zárd be a többi programot, amely a gépet használja, például az EOS Utility programot. Ha ez sem segít, tedd a kártyát kártyaolvasóba.</p>
+<h3>A fotók kevésbé élesek, mint vártad</h3>
+<p>Ha kevés a grafikus memória, a Phausis a nagy fotókat élesítés és zajcsökkentés nélkül mutatja, és ezt jelzi is. Zárd be a többi programot, amely a videokártyát használja.</p>
+<h3 id="report">Hibajelentés készítése</h3>
+<p>Valami nem úgy működött, ahogy kellene, vagy a Phausis magától bezárult? Kattints a jobb felső sarokban a <b>?</b> gombra, majd a <b>Hibajelentés…</b> pontra. A Phausis egyetlen ZIP-fájlt ír az asztalra. Ebben az van, hogy mit csinált a program az utóbbi indításokkor, az összeomlási fájlok, ha vannak, a beállítások és a számítógép adatai, például a videokártya típusa. A neved, a számítógép neve és a mappáid nem szerepelnek a szövegekben, a fájlnevek viszont megmaradnak. Az összeomlási fájlokban a program memóriájának kis részletei is benne lehetnek. Ha egy bizonyos fotóval van baj, azt is hozzáadhatod.</p>
+<p>A program a jelentésből semmit sem küld el. Ha szeretnéd, nézz bele a fájlba. <b>Az oldal megnyitása</b> gomb <a href="https://siposcsaba89.github.io/phausis-releases/feedback-hu.html">a hibák és ötletek oldalára</a> visz, amely már ismeri a verziót, a rendszeredet és a videokártyádat. Ott írd meg, mit csináltál éppen, amikor a hiba jött. Ott minden nyilvános, ezért csak akkor csatold a fájlt, ha bárki láthatja, ami benne van, főleg a fotódat.</p>
+<p>Van egy ötleted, vagy hiányzik valami? A <b>?</b> gomb alatt az <b>Írd meg a véleményed…</b> is ott van.</p>
+<h3 id="places">Hol vannak a beállítások?</h3>
+<p>Windowson a <code>%LOCALAPPDATA%\Phausis</code> mappában. Ezt írd be az Intéző címsorába. Linuxon a <code>~/.local/share/Phausis</code> mappában. Ha bezárt Phausis mellett törlöd a <code>settings.json</code> fájlt, a program az eredeti beállításokkal indul. Az <code>edits</code>, a <code>presets</code> és a <code>looks</code> mappát ne töröld.</p>
+
+<h2 id="credits">Az útmutató fotói</h2>
+<p>A képeken látható fotók a raw.pixls.us mintafájl-gyűjteményből származnak. Szerzőik <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.hu">CC0 1.0</a> licenccel tették közzé őket. Néhányat a képekhez szerkesztettünk.</p>
+<ul class="credits">
+<li data-photo="Tengerpart/DSC_1561.NEF">Sziklák a tengerben, Nikon D3400: <a href="https://raw.pixls.us/getfile.php/1561/nice/Nikon%20-%20D3400%20-%2012bit%2012bit%20compressed%20(Lossy%20(type%202))%20(3:2).NEF">raw.pixls.us/1561</a></li>
+<li data-photo="Dombok/DSC_8079.NEF">Zöld dombok, Nikon D200: <a href="https://raw.pixls.us/getfile.php/8079/nice/Nikon%20-%20D200%20-%2012bit%20compressed%20(Lossy%20(type%201))%20(3:2).nef">raw.pixls.us/8079</a></li>
+<li data-photo="Dombok/DSC_2902.NEF">Fák, Nikon D3500: <a href="https://raw.pixls.us/getfile.php/2902/nice/Nikon%20-%20D3500%20-%2012bit%2012bit%20compressed%20(Lossy%20(type%202))%20(3:2).NEF">raw.pixls.us/2902</a></li>
+<li data-photo="Város/IMG_5051.CR3">Város télen, Canon EOS R3: <a href="https://raw.pixls.us/getfile.php/5051/nice/Canon%20-%20EOS%20R3%20-%203:2.CR3">raw.pixls.us/5051</a></li>
+<li data-photo="Dombok/DSC_1325.NEF">Fák, Nikon D90: <a href="https://raw.pixls.us/getfile.php/1325/nice/Nikon%20-%20D90%20-%2012bit%2012bit%20compressed%20(Lossy%20(type%202))%20(3:2).NEF">raw.pixls.us/1325</a></li>
+<li data-photo="Kert/IMG_5635.CR3">Virág, Canon EOS R7: <a href="https://raw.pixls.us/getfile.php/5635/nice/Canon%20-%20EOS%20R7%20-%203:2.CR3">raw.pixls.us/5635</a></li>
+<li data-photo="Kert/IMG_7897.CR3">Virágok, Canon EOS R100: <a href="https://raw.pixls.us/getfile.php/7897/nice/Canon%20-%20EOS%20R100%20-%20CRAW%20(3:2).CR3">raw.pixls.us/7897</a></li>
+<li data-photo="Kert/IMG_4515.CR3">Metélőhagyma, Canon EOS R: <a href="https://raw.pixls.us/getfile.php/4515/nice/Canon%20-%20EOS%20R%20-%203:2.CR3">raw.pixls.us/4515</a></li>
+<li data-photo="Állatok/DSC_1883.NEF">Keselyű, Nikon 1 J5: <a href="https://raw.pixls.us/getfile.php/1883/nice/Nikon%20-%201%20J5%20-%2012bit%2012bit%20compressed%20(Lossy%20(type%202))%20(3:2).nef">raw.pixls.us/1883</a></li>
+<li data-photo="Otthon/IMG_4662.CR3">Agyagfigurák, Canon EOS R6: <a href="https://raw.pixls.us/getfile.php/4662/nice/Canon%20-%20EOS%20R6%20-%203:2.CR3">raw.pixls.us/4662</a></li>
+<li data-photo="Otthon/IMG_4694.CR3">Gyümölcs, Canon EOS R5: <a href="https://raw.pixls.us/getfile.php/4694/nice/Canon%20-%20EOS%20R5%20-%203:2.CR3">raw.pixls.us/4694</a></li>
+<li data-photo="Otthon/DSC_0926.NEF">Gyümölcs, Nikon D300: <a href="https://raw.pixls.us/getfile.php/926/nice/Nikon%20-%20D300%20-%2014bit%2014bit%20uncompressed%20(3:2).NEF">raw.pixls.us/926</a></li>
+<li data-photo="Város/DSC_2218.NEF">Ház, Nikon D5: <a href="https://raw.pixls.us/getfile.php/2218/nice/Nikon%20-%20D5%20-%2014bit%2014bit%20compressed%20(Lossy%20(type%202))%20(3:2).NEF">raw.pixls.us/2218</a></li>
+<li data-photo="Város/DSC_3647.NEF">Park és város, Nikon Z 50: <a href="https://raw.pixls.us/getfile.php/3647/nice/Nikon%20-%20Z%2050%20-%2014bit%2014bit%20compressed%20(3:2).NEF">raw.pixls.us/3647</a></li>
+<li data-photo="Város/IMG_6053.CR3">Folyó, Canon PowerShot G7 X Mark III: <a href="https://raw.pixls.us/getfile.php/6053/nice/Canon%20-%20PowerShot%20G7%20X%20Mark%20III%20-%203:2.CR3">raw.pixls.us/6053</a></li>
+<li data-photo="Város/IMG_4656.CR3">Virágcserép, Canon EOS M50: <a href="https://raw.pixls.us/getfile.php/4656/nice/Canon%20-%20EOS%20M50%20-%203:2.CR3">raw.pixls.us/4656</a></li>
+</ul>
+</main>
+</div>
+</body>
+</html>

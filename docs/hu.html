@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phausis RAW: ingyenes RAW-előhívó Windowsra, Linuxra és Androidra</title>
+<meta name="description" content="A Phausis RAW ingyenes RAW-előhívó Windowsra, Linuxra és Androidra. Béta, tesztelőket keresek.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="icon" href="pictures/icon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="Phausis RAW: ingyenes RAW-előhívó Windowsra, Linuxra és Androidra">
+<meta property="og:description" content="A Phausis RAW ingyenes RAW-előhívó Windowsra, Linuxra és Androidra. Béta, tesztelőket keresek.">
+<meta property="og:image" content="https://siposcsaba89.github.io/phausis-releases/pictures/share.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://siposcsaba89.github.io/phausis-releases/hu.html">
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomhoz</a>
+<nav class="bar"><div class="wrap"><a class="home" href="#"><img src="pictures/icon.svg" width="34" height="34" alt="">Phausis RAW</a><a class="wide" href="#cameras">Fényképezőgépek</a>
+<a class="wide" href="#how">Hogyan működik</a><a class="wide" href="manual/hu.html">Útmutató</a><a href="#download">Letöltés</a><a href="feedback-hu.html">Visszajelzés</a><a href="index.html" lang="en" hreflang="en">English</a></div></nav>
+<main id="main">
+<header class="wrap intro">
+<h1>Ingyenes RAW-előhívó Windowsra, Linuxra és Androidra. Béta, tesztelőket keresek.</h1>
+<p class="lead">Megnyitsz egy mappát, és előhívod a fotóidat: expozíció, színek, zaj, élesség, objektívhibák és kivágás, a végén JPEG vagy 16 bites TIFF. Nincs katalógus, és nem kell regisztráció. A szerkesztéseid egy kis fájlba kerülnek, minden fotó mellé. A Phausis a saját nyers fájljaidból meg tudja tanulni a géped JPEG-jeinek színvilágát, és androidos táblagépen vagy telefonon is ugyanazokat az eszközöket adja.</p>
+<p class="lead">Sok fotóhoz ennyi elég: megnyitod a mappát, előhívod a képeket, és exportálsz. Maszkok, az egyes színek külön állítása és az sRGB-n kívüli színterek még nincsenek benne, de tervezem őket. Leginkább a saját Canon EOS 77D-mmel teszteltem, ezért olyan fotósokat keresek, akik megnyitják a saját nyers fájljaikat, és megírják, mi néz ki rosszul.</p>
+<div class="buttons"><a class="button" href="#download">A béta letöltése</a><a class="button quiet" href="#feedback">Hiba vagy ötlet beküldése</a><a class="button quiet" href="#cameras">Megnyitja a gépem fájljait?</a></div>
+<p class="note">A Phausis soha nem módosítja a nyers fájljaidat. Ennek ellenére, mint minden bétánál, legyen biztonsági másolatod a fotóidról és a szerkesztéseidről. A forráskód még nem nyilvános.</p>
+<img src="pictures/editor-hu.jpg" width="1600" height="1000" alt="A szerkesztő: hegyvidéki táj, mellette a hisztogram és a csúszkák">
+</header>
+<section class="shade" id="download"><div class="wrap">
+<h2>Letöltés</h2>
+<p class="note"><span data-before>Ha egy gomb a verziók listáját nyitja meg, ott válaszd ki a rendszerednek való fájlt.</span><span data-new hidden>A legújabb verzió: <b data-version></b>.</span> <a href="https://github.com/siposcsaba89/phausis-releases/releases">Minden verzió</a></p>
+<div class="two">
+<div id="get-windows"><h3>Windows</h3><p>Indítsd el a telepítőt. Nem kell hozzá rendszergazdai jog. Még nincs aláírva, ezért a Windows ismeretlen programra figyelmeztet: válaszd a „További információ”, majd a „Futtatás mindenképpen” gombot.</p><p class="act"><a class="button quiet" href="https://github.com/siposcsaba89/phausis-releases/releases" data-system="windows" data-file="setup.exe">Letöltés</a> <a class="sum" hidden>A fájl ellenőrző összege</a></p></div>
+<div id="get-linux"><h3>Linux</h3><p>Futtasd a fájlt egy terminálban. Csak neked telepíti, nem az egész gépre:</p><code>sh Phausis-<span data-version>VERZIÓ</span>-linux-x64.sh</code><p>A Phausis bekerül a programok menüjébe. A ~/.local/opt/phausis mappában lévő uninstall.sh távolítja el.</p><p class="act"><a class="button quiet" href="https://github.com/siposcsaba89/phausis-releases/releases" data-system="linux" data-file="linux-x64.sh">Letöltés</a> <a class="sum" hidden>A fájl ellenőrző összege</a></p></div>
+<div id="get-android"><h3>Android</h3><p>Android 12-t vagy újabbat futtató táblagépekre és telefonokra. Koppints a letöltött fájlra. Az Android megkérdezi, hogy a böngésződ telepíthet-e alkalmazásokat: engedd meg.</p><p class="act"><a class="button quiet" href="https://github.com/siposcsaba89/phausis-releases/releases" data-system="android" data-file="android.apk">Letöltés</a> <a class="sum" hidden>A fájl ellenőrző összege</a></p></div>
+<div id="get-arm"><h3>ARM-os Windows (Snapdragon)</h3><p>Ez a változat kísérlet. Az automatikus tesztek egy ARM-os gépen sikerültek, de a Snapdragon grafikus chipjével még senki nem próbálta. Ha kipróbálod, kérlek, írd meg, hogy ment.</p><p class="act"><a class="button quiet" href="https://github.com/siposcsaba89/phausis-releases/releases" data-system="arm" data-file="arm64-setup.exe">Letöltés</a> <a class="sum" hidden>A fájl ellenőrző összege</a></p></div>
+</div>
+<p class="note"><a href="#need">Mi kell hozzá?</a></p>
+</div></section>
+<section class="water" id="feedback"><div class="wrap">
+<h2>Hiba vagy ötlet beküldése</h2><p class="lead">Ezzel segítesz a legtöbbet. Nyiss meg egy mappát a saját nyers fájljaiddal, és hasonlítsd össze azzal a programmal, amelyet máskor használsz. Ha egy fotó rosszul néz ki, vagy nem nyílik meg, írd meg, milyen géppel készült, és ha tudod, küldd el a nyers fájlt is.</p>
+<p class="note">Az űrlapok a GitHubon vannak, ingyenes fiók kell hozzájuk. Előbb azt hozd létre, aztán gyere vissza erre az oldalra.</p>
+<div class="three"><div><h3>Valami nem működött</h3><p>Írd meg, mit csináltál és mi történt. A programban a ? gomb alatt ott a „Hibajelentés…”, amely egy fájlba gyűjti a technikai részt, és megnyitja az űrlapot.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=4-magyar.yml&amp;title=Hiba%3A+">Hiba bejelentése</a></p></div>
+<div><h3>Egy gép képei nem jók</h3><p>Nem nyílik meg egy fotó, vagy nem jók a színei. Egy olyan próbafotó segít a legtöbbet, amelyet bárki láthat.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=4-magyar.yml&amp;title=F%C3%A9nyk%C3%A9pez%C5%91g%C3%A9p%3A+">Nem jók a képeim</a></p></div>
+<div><h3>Van egy ötleted</h3><p>Hiányzik valami, vagy lehetne egyszerűbb? Meséld el, hogyan dolgozol a fotóiddal.</p><p class="act"><a class="button" data-form href="https://github.com/siposcsaba89/phausis-releases/issues/new?template=4-magyar.yml&amp;title=%C3%96tlet%3A+">Ötlet megosztása</a></p></div></div>
+<p class="note">Csak az első kérdés kötelező, és ott minden nyilvános. A Phausis jelentésfájlja segít, de ki is hagyhatod. A szövegeiben nincs benne a neved, a géped neve és a mappáid. A fotófájlok neve benne van, és az összeomlási fájlokban a program memóriájának kis részei is lehetnek. Ha bejelölted az „Ezzel a fotóval együtt” kapcsolót, maga a fotó is benne van. A GitHub 25 MB-os fájlokat fogad el.</p>
+<p class="note">Nincs GitHub-fiókod? Írj a <a href="mailto:phausis@outlook.com">phausis@outlook.com</a> címre. Csak én olvasom. A nagy nyers fájlok nem férnek el egy e-mailben, ezért előbb írd le, mi a baj a fotóval, és válaszolok.</p>
+<p class="note">A GitHub e-mailt küld, amikor válaszolok. Magyarul és angolul is írhatsz. <a href="https://github.com/siposcsaba89/phausis-releases/issues">Mit írtak mások?</a></p>
+</div></section>
+<section id="why"><div class="wrap">
+<h2>Miben más?</h2>
+<div class="two"><div><h3>Megtanulja a géped színvilágát</h3><p>A Phausis összehasonlítja a saját nyers fájljaidat a bennük tárolt JPEG-ekkel. Az új fotók ezután olyan színekkel indulhatnak, mint a gép JPEG-je. Legalább 3 különböző téma kell hozzá, de 10 vagy több jobb, és egy-két percig tart a számítógépeden. Egymás mellett mutatja a képeket, számmal is megadja az eltérést, és a túl pontatlan eredményt elutasítja. Fujifilm X-Trans gépekkel és DNG-fájlokkal még nem megy. Ez egy színvilág másolása, nem színkalibráció. Szeretném megtudni, hogy az enyémeken kívül más gépekkel mennyire jól működik.</p></div>
+<div><h3>Ugyanazok a szerkesztések Androidon</h3><p>A táblagépen vagy a telefonon ugyanazok az előhívó eszközök vannak, mint a számítógépen. Átmásolod a fotóid mappáját, és ott folytatod, ahol abbahagytad. Monitorral, billentyűzettel és egérrel úgy dolgozol, mint egy számítógépen.</p></div>
+<div><h3>MI-programok is használhatják (MCP)</h3><p>A Phausisnak van MCP-szervere Windowsra és Linuxra. Egy MCP-t támogató MI-program ezen keresztül válogathatja, szerkesztheti és exportálhatja a fotóidat. Semmi sincs összekötve, amíg te magad meg nem teszed, és akkor is csak az engedélyezett mappákat éri el. Látja a képeket, és el is küldheti őket a készítőjének, ezért nézd meg a beállításait. A lépéseit az előzmények megjelölik, és vissza tudod vonni őket.</p></div>
+<div><h3>Kicsi, és a szerkesztéseid a fotóid mellett maradnak</h3><p>A windowsos telepítő 19 MB. Minden fotó szerkesztései egy olvasható fájlban vannak, a fotó mellett. Ha eltávolítod a Phausist, a fotóid és a szerkesztéseid megmaradnak.</p></div></div>
+</div></section>
+<section class="shade" id="all"><div class="wrap">
+<h2>Mit tud, és mit nem</h2>
+<div class="two"><div><h3>Tudja</h3><ul><li>fotók másolása kártyáról vagy fényképezőgépről; minden másolatot összehasonlít az eredetivel. Ez új, ezért ne töröld a kártyát, amíg nem láttad a fotókat</li>
+<li>egyszerű válogatás csillagokkal, zászlókkal és szűrőkkel, két fotó egymás mellett is</li>
+<li>expozíció, csúcsfények, árnyékok, tónusgörbe, fehéregyensúly, élénkség és telítettség</li>
+<li>zajcsökkentés, élesítés és objektívhibák javítása</li>
+<li>vágás, kiegyenesítés és porszemek eltüntetése</li>
+<li>beállítások másolása sok fotóra, stílusok mentése, és visszavonás újraindítás után is</li>
+<li>exportálás JPEG-be és 16 bites TIFF-be</li></ul></div><div id="cannot"><h3>Nem tudja</h3><ul><li>maszkok, ecsetek vagy rétegek</li>
+<li>nagyobb dolgok eltüntetése: a folteszköz porszemekre való</li>
+<li>egyes színek külön állítása vagy a perspektíva javítása</li>
+<li>exportálás az sRGB-n kívül más színtérbe</li>
+<li>csillagok írása XMP-fájlokba (olvasni tudja őket)</li>
+<li>JPEG-, HEIC- vagy TIFF-fájlok szerkesztése</li>
+<li>a kép tartalmának felismerése (például emberek, táj) és kulcsszavazás</li>
+<li>nyomtatás, felhős szinkronizálás, Mac-változat</li></ul></div></div>
+<p class="note">Minden funkciót képekkel mutat be az <a href="manual/hu.html">útmutató.</a></p>
+</div></section>
+<section id="android"><div class="wrap">
+<h2>Androidos táblagépen vagy telefonon, akár monitorra kötve</h2><p class="lead">Az androidos alkalmazásban ugyanazok az előhívó eszközök és ugyanazok a szerkesztési fájlok vannak, és magán a készüléken számol. Egy gyors táblagépen, például a Xiaomi Pad 8 Prón, a csúszkák követik az ujjadat. Egy régebbi telefon, például a Galaxy S10e, lassabb, de használható. Androidon az alkalmazásban még nem lehet fotót törölni, az importálást valódi kártyáról még nem próbáltam, és az alkalmazás nem keres új verziót.</p><p class="lead">Az ujjakhoz való elrendezésben nagyok a kezelőelemek. Kösd a táblagépet vagy a telefont egy monitorra, tegyél mellé billentyűzetet és egeret, válts a számítógépes elrendezésre, és számítógép nélkül is asztali programod van. Ezt egy Xiaomi Pad 8 Próval és egy Galaxy S25-tel próbáltam. Ehhez a készüléknek támogatnia kell a képkimenetet USB-C-n keresztül. A Phausis a telefon saját képernyőjén is használható, de ott kevés a hely.</p>
+<img class="wide-picture" src="pictures/tablet-hu.jpg" width="1800" height="1202" loading="lazy" decoding="async" alt="A szerkesztő táblagépen: patak őszi fák között, mellette nagy csúszkák"><p class="note">Az ujjakhoz való elrendezés egy Xiaomi Pad 8 Prón.</p>
+</div></section>
+<section class="shade" id="cameras"><div class="wrap">
+<h2>Fényképezőgépek</h2><p class="lead">A Phausis ezeknek a gépeknek a fájljait olvassa. A Canon EOS 77D színeit ismerem a legjobban, több mint ezer fotóból. Sok másikat egy-egy fájllal ellenőriztem, néhányat még nem. Az ismeretlen gép fotója általában megnyílik, közelítő színekkel és figyelmeztetéssel. A legegyszerűbb próba egy mappa a saját fotóiddal.</p>
+<dl class="makers"><div><dt>Canon</dt><dd>Csaknem 100 modell CR3- és CR2-fájlokkal, az EOS 5D-től az R6 Mark III-ig. Nem megy: sRAW és mRAW</dd></div>
+<div><dt>Nikon</dt><dd>81 modell NEF-fájlokkal, a D1H-tól a Z 9-ig és a Z6III-ig. Nem megy: a High Efficiency tömörítés és a kis méretű RAW</dd></div>
+<div><dt>Sony</dt><dd>A legtöbb α, NEX, RX és ZV gép ARW-fájlokkal. Nem megy: a NEX-3, a régi tükörreflexesek, például az α200 és az α900, a veszteségmentes tömörítés M vagy S méretben, és az α7 V új tömörítése</dd></div>
+<div><dt>Fujifilm</dt><dd>X és GFX gépek RAF-fájlokkal. Nem megy: X10, X-S1 és XF1</dd></div>
+<div><dt>Olympus, OM System</dt><dd>A legtöbb gép az OM-1-ig, ORF-fájlokkal</dd></div>
+<div><dt>Panasonic, Leica</dt><dd>Lumix G és S, sok kompakt gép, valamint a Leica D-Lux, V-Lux és C-Lux</dd></div>
+<div><dt>Pentax</dt><dd>K gépek, valamint a 645D és a 645Z, PEF-fájlokkal</dd></div>
+<div><dt>Telefonok, drónok, mások</dt><dd>A legtöbb DNG-fájl. Nem megy: monokróm gépek DNG-fájljai</dd></div>
+<div><dt>Még nem</dt><dd>A Samsung, a Sigma, a Hasselblad és a Phase One nyers fájljai</dd></div></dl>
+</div></section>
+<section id="need"><div class="wrap">
+<h2>Mi kell hozzá?</h2>
+<dl class="makers"><div><dt>Rendszer</dt><dd>64 bites Windows 10 vagy 11, kísérletképpen ARM-os Windows 11, illetve Linux: Ubuntu 24.04 vagy egy legalább ennyire új disztribúció</dd></div>
+<div><dt>Android</dt><dd>Android 12 vagy újabb, és Vulkan 1.1-et támogató grafikus chip. Kipróbálva: Xiaomi Pad 8 Pro, Galaxy S25 és Galaxy S10e</dd></div>
+<div><dt>Grafika</dt><dd>Windowson és Linuxon sok videokártya és processzorba épített grafika megfelel, ha az illesztőprogramja (drivere) támogatja a Vulkan 1.2-t. A Phausis szól, ha a tiéd nem. Érdemes a legújabb drivert telepíteni</dd></div>
+<div><dt>Memória</dt><dd>16 GB kényelmes. 8 GB is elég lehet, de ezt még nem próbáltam. Egy megnyitott 24 megapixeles fotóval maga a Phausis kb. 0,6–0,9 GB-ot használt, exportálás közben 1,3 GB-ot</dd></div>
+<div><dt>Videomemória</dt><dd>4 GB vagy több a legjobb. Kevesebbel, vagy processzorba épített grafikával, kettő helyett egyszerre egy fotót exportál. Ha egy nagy fotó nem fér el, élesítés és zajcsökkentés nélkül jelenik meg, és a Phausis ezt jelzi is</dd></div>
+<div><dt>Lemez</dt><dd>Windowson nagyjából 60 MB a programnak, és legfeljebb kb. 0,5 GB a kis előnézeteknek</dd></div>
+<div><dt>Ezeken próbáltam</dt><dd>NVIDIA GeForce GTX 1080, NVIDIA RTX PRO 1000 és Intel Arc Pro 140T. AMD-n még nem</dd></div></dl>
+</div></section>
+<section class="shade" id="how"><div class="wrap">
+<h2>Hogyan működik</h2>
+<dl class="makers"><div><dt>Nyers fájlok</dt><dd>Saját dekóderek. A CR3 és a tömörített NEF dekódere a LibRaw egyes részein alapul</dd></div>
+<div><dt>Színek kiegészítése (demosaic)</dt><dd>Bayer-érzékelőnél minden képpontot abban az irányban egészít ki, vízszintesen vagy függőlegesen, amelyik jobban illik. Az X-Transhoz külön módszer van</dd></div>
+<div><dt>Zaj és élesség</dt><dd>A zajt egymást átfedő, 8 × 8 képpontos blokkokban csökkenti (DCT). A kezdő erősséget a fotóban mért zaj vagy az ISO-érték adja</dd></div>
+<div><dt>Objektívek</dt><dd>A javítás adatai a fotóból jönnek, ha a Phausis ki tudja olvasni, vagy a Lensfun adataiból. A Sony-fájlokban lévőket még nem használja</dd></div>
+<div><dt>Színek</dt><dd>Az alapszínek a nyers fájlból származnak, ha benne vannak, különben a LibRaw táblázatából. Néhány géphez a Phausis saját színvilágot is ad, és a tiédhez is meg tud tanulni egyet. Ismert hibák: a nagyon világos, erős narancssárga rózsaszínbe, a mélykék lilába hajolhat, az apró fényes pontoknak pedig színes szélük lehet</dd></div>
+<div><dt>A képernyőd</dt><dd>A Phausis a rendszertől kérdezi meg a képernyő színeit. A csak táblázatot (LUT) tartalmazó profilokat nem használja</dd></div>
+<div><dt>Szerkesztések</dt><dd>Olvasható JSON-fájl minden fotó mellett, az utolsó 100 lépéssel. Nincs katalógus</dd></div>
+<div><dt>Internet</dt><dd>Nincs fiók és nincs feltöltés. Új verziót csak akkor keres, ha megengeded</dd></div></dl>
+</div></section>
+<section id="story"><div class="wrap">
+<h2>Miért készítettem?</h2><p class="lead">2018-ban kezdtem el a Phausist, mert a Canon Digital Photo Professional nagyon lassú volt nekem. CUDA-val és OpenCL-lel dolgoztam, és láttam, mennyi idő megy el azzal, hogy a képeket a processzor és a videokártya memóriája között másolgatjuk. Ezért a Phausis a videokártyán számol, és ahol csak lehet, elkerüli ezt a másolást. A prototípusomból mesterséges intelligencia segítségével lett a mai program.</p>
+</div></section>
+<section class="shade" id="questions"><div class="wrap">
+<h2>Kérdések</h2>
+<details><summary>Fizetni kell érte?</summary><p>Nem. A béta ingyenes, fizetett fotós munkához is. Továbbadni nem szabad, ezért kérlek, inkább ennek az oldalnak a linkjét küldd el. A későbbi verziók licence más lehet.</p></details>
+<details><summary>Nyílt a forráskódja?</summary><p>Még nem. Valószínűleg nyilvános lesz, de még nem döntöttem el, mikor és milyen licenccel. A más projektekből származó részek és licenceik listája a programban van.</p></details>
+<details><summary>Mesterséges intelligenciával készült?</summary><p>Igen, a segítségével. A Phausis 2018-ban a saját prototípusomként indult. Nagyon egyszerű felülete volt, és csak Adobe DNG-fájlokat tudott megnyitni. Egy MI-asszisztens segített abban, hogy a mai program legyen belőle: vele készült a mostani felület és megjelenés, és vele bővült a támogatás sok fényképezőgépre. A mai kód nagy része vele készült. A Phausist a saját fotóimmal tesztelem.</p></details>
+<details><summary>Mi lesz a fotóimmal, ha eltávolítom?</summary><p>Semmi. A fotóid és a mellettük lévő szerkesztések megmaradnak. Windowson és Linuxon a stílusaid is. Csak a beállítások és a gyorsítótárak törlődnek, ha szeretnéd. Az Android az alkalmazással együtt a stílusokat és a beállításokat is törli, ezért előbb készíts róluk mentést a beállításokban.</p></details>
+<details><summary>Hogyan kapok új verziót?</summary><p>Windowson és Linuxon a Phausis szól, ha van új verzió, amennyiben megengeded. Androidon ezt az oldalt nézd meg. Te töltöd le és telepíted, a szerkesztéseid megmaradnak.</p></details>
+<details><summary>Honnan tudom, hogy a letöltés hiánytalan?</summary><p>Minden fájl mellett van egy másik, amely .sha256-ra végződik. Az ebben lévő ellenőrző összeget tudod összehasonlítani. A letöltési oldal leírja, hogyan.</p></details>
+<details><summary>Honnan ered a neve?</summary><p>A Phausis egy szentjánosbogár-nemzetség neve.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>A saját eszközeiden ingyen használhatod, fizetett fotós munkához is. <a href="https://github.com/siposcsaba89/phausis-releases/blob/main/LICENCE.hu.txt">A licenc szövege</a></p>
+<p>© 2026 Sipos Csaba. Az ujjakhoz való elrendezés képén látható fotó a raw.pixls.us oldalról származik (CC0). A másik a saját képem, máshol nem használható fel. <a href="mailto:phausis@outlook.com">phausis@outlook.com</a></p>
+</div></footer>
+<script>
+const agent = navigator.userAgent;
+const here = /Android/.test(agent) ? 'android' : /Windows/.test(agent) ? 'windows' : /Linux/.test(agent) && !/CrOS|aarch64|arm/.test(agent) ? 'linux' : '';
+const highlight = system => {
+    for (const link of document.querySelectorAll('[data-file]'))
+        link.classList.toggle('quiet', link.dataset.system !== system);
+    if (system)
+        document.querySelector('.intro .button').href = '#get-' + system;
+};
+highlight(here);
+if (here === 'windows')
+    navigator.userAgentData?.getHighEntropyValues?.(['architecture']).then(values => values.architecture === 'arm' && highlight('arm'), () => {});
+fetch('https://raw.githubusercontent.com/siposcsaba89/phausis-releases/main/latest.json').then(answer => answer.ok ? answer.json() : null).then(list => {
+    const version = (list?.final?.windows ?? list?.beta?.windows)?.version;
+    if (list?.format !== 1 || !/^[0-9]+[.][0-9]+[.][0-9]+(-beta[.][0-9]+)?$/.test(version ?? ''))
+        return;
+    document.querySelector('[data-before]').hidden = true;
+    document.querySelector('[data-new]').hidden = false;
+    for (const text of document.querySelectorAll('[data-version]'))
+        text.textContent = version;
+    for (const link of document.querySelectorAll('[data-file]')) {
+        link.href = `https://github.com/siposcsaba89/phausis-releases/releases/download/v${version}/Phausis-${version}-${link.dataset.file}`;
+        const sum = link.nextElementSibling;
+        sum.href = link.href + '.sha256';
+        sum.hidden = false;
+    }
+}).catch(() => {});
+</script>
+</body>
+</html>

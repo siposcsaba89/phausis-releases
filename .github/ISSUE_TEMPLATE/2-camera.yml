@@ -1,0 +1,39 @@
+name: My camera or photo looks wrong
+description: A raw file cannot be opened, or its colours are not right
+title: "Camera: "
+labels: [camera]
+body:
+  - type: input
+    id: camera
+    attributes:
+      label: Camera
+      placeholder: Nikon Z 6, NEF, lossless compressed
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options: [The photo cannot be opened, The colours are wrong, It is too bright or too dark, Lines or spots or noise, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Tell me more
+      description: A screenshot beside the JPEG of the camera helps most.
+  - type: textarea
+    id: file
+    attributes:
+      label: A raw file I can test with
+      description: |
+        Only if everybody may see it. Put the raw file into a ZIP and drop it here, up to 25 MB. For a larger one, paste a link. Choose a photo without people.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Phausis
+      placeholder: 1.0.0-beta.2
+  - type: input
+    id: computer
+    attributes:
+      label: System and graphics card

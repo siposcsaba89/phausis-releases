@@ -1,0 +1,43 @@
+name: Hiba vagy ötlet magyarul
+description: Összeomlás, furcsa kép, nem olvasható fotó vagy kívánság
+labels: [magyar]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Köszönjük, hogy írsz. Csak az első kérdés kötelező. **Itt minden nyilvános.**
+  - type: textarea
+    id: what
+    attributes:
+      label: Mi történt, vagy mit szeretnél?
+      description: Mit csináltál, mit vártál, és mi történt helyette? Egy képernyőkép sokat segít, csak húzd ide.
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: Ha hiba, újra előfordul?
+      options: [Mindig, Néha, Csak egyszer történt, Nem próbáltam]
+  - type: input
+    id: version
+    attributes:
+      label: A Phausis verziója
+      description: A beállításokban, a „Névjegy” alatt. A program kitölti, ha a hibajelentésből jössz.
+      placeholder: 1.0.0-beta.2
+  - type: input
+    id: computer
+    attributes:
+      label: Rendszer és videokártya
+      placeholder: Windows 11, NVIDIA GeForce GTX 1080
+  - type: input
+    id: camera
+    attributes:
+      label: Fényképezőgép, ha fotóról van szó
+      placeholder: Canon EOS 77D, CR2
+  - type: textarea
+    id: report
+    attributes:
+      label: A program jelentése, ha hibáról van szó
+      description: |
+        A Phausisban kattints jobbra fent a **?** gombra, majd a „Hibajelentés…” pontra, és húzd ide az asztalodról a ZIP-fájlt.
+        A neved és a mappáid nincsenek benne, de a fotófájlok neve igen, és az összeomlási fájlokban a program memóriájának kis részei is lehetnek. Ha bejelölted az „Ezzel a fotóval együtt” kapcsolót, maga a fotó is benne van. Csak akkor csatold, ha bárki láthatja. A GitHub 25 MB-os fájlokat fogad el.

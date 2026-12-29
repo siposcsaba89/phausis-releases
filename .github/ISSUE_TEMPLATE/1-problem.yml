@@ -1,0 +1,44 @@
+name: Something went wrong
+description: A crash, a wrong picture, or anything that did not work as you expected
+title: "Problem: "
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling me. Only the first question is required. **Everything here is public.**
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what came instead? A screenshot helps a lot, just drop it here.
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: Does it happen again?
+      options: [Every time, Sometimes, Only once, I have not tried]
+  - type: input
+    id: version
+    attributes:
+      label: Version of Phausis
+      description: In the settings under "About". The program fills this in when you come from its problem report.
+      placeholder: 1.0.0-beta.2
+  - type: input
+    id: computer
+    attributes:
+      label: System and graphics card
+      placeholder: Windows 11, NVIDIA GeForce GTX 1080
+  - type: input
+    id: camera
+    attributes:
+      label: Camera, if it is about a photo
+      placeholder: Canon EOS 77D, CR2
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report
+      description: |
+        In Phausis, click **?** at the top right, then "Problem report…", and drop the ZIP file from your desktop here.
+        It leaves out your name and folders, but has the names of your photo files, and crash files can hold small parts of the program's memory. If you ticked "Together with this photo", the photo itself is inside. Attach it only if everybody may see it. GitHub takes files up to 25 MB.

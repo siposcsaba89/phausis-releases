@@ -1,0 +1,12 @@
+name: Idea or wish
+description: What would make your work with photos easier?
+title: "Idea: "
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: Tell me about the work, not only the button. Other programs that do it well are good examples.
+    validations:
+      required: true

@@ -1,29 +1,13 @@
-﻿Phausis RAW: licenc a béta verziókhoz
+﻿Phausis RAW
+Copyright 2018-2026 Csaba Sipos
 
-Copyright (C) 2026 Csaba Sipos
+A Phausis ingyenes, a forráskódja nyílt, és az Apache License 2.0 érvényes rá. A licenc angol szövege a LICENCE.txt fájlban van, és az számít. Ez itt csak rövid magyarázat:
 
-Ez egy megállapodás közted és Csaba Sipos, a Phausis kiadója között. A Phausis telepítésével vagy használatával elfogadod. Ha nem értesz egyet vele, ne telepítsd a programot.
+- A Phausist bármire használhatod, fizetett munkára is. Lemásolhatod, módosíthatod és továbbadhatod.
+- Aki továbbadja, mellékeli a licencet és a COPYRIGHT.txt fájlban lévő közléseket, és jelzi, ha valamit megváltoztatott.
+- A licenc nem ad jogot a Phausis nevének és logójának használatára.
+- A programra nincs garancia. Készíts biztonsági mentést a fotóidról és a módosításaidról, főleg ha béta verziót használsz.
 
-1. Amit megtehetsz
-A Phausist ingyen használhatod, akárhány saját eszközödön, magáncélra és fizetett fotós munkára is. Saját biztonsági mentésre másolatot készíthetsz róla.
+A fotóid, a módosításaid és minden, amit a Phausisszal készítesz, a tiéd.
 
-2. A fotóid a tieid
-A fotóid, a módosításaid és minden, amit a Phausisszal készítesz, a tiéd. A kiadó semmilyen jogot nem kap rájuk.
-
-3. Amit nem tehetsz meg
-A Phausist nem adhatod tovább másoknak, nem teheted közzé, nem adhatod el, nem adhatod bérbe vagy kölcsön, és nem üzemeltetheted szolgáltatásként mások számára. Inkább mondd meg nekik, honnan tölthetik le. Nem fejtheted vissza, nem szedheted szét és nem módosíthatod, kivéve, ha ezt a törvény a kiadó hozzájárulása nélkül is megengedi.
-
-4. Ez béta verzió
-A béta verziók befejezetlenek, és lehetnek bennük hibák, olyanok is, amelyek miatt adatok sérülnek vagy elvesznek. Készíts biztonsági mentést a fotóidról és a módosításaidról, és megismételhetetlen munkánál ne hagyatkozz csak a Phausisra. A kiadó nem ígér támogatást, javítást vagy további verziókat. A későbbi verzióknak más licence lehet.
-
-5. Nincs szavatosság, korlátozott felelősség
-A Phausist ingyen és a jelenlegi állapotában kapod. Amennyire a törvény megengedi, a kiadó semmilyen szavatosságot vagy jótállást nem vállal, és nem felel a Phausis használatából vagy használhatatlanságából eredő károkért.
-Ez nem korlátozza azt a felelősséget, amelyet a törvény szerint senki sem korlátozhat, például a szándékosan vagy súlyos gondatlansággal okozott kárért, illetve az életben, testi épségben vagy egészségben okozott kárért. Ha fogyasztó vagy, megmarad minden jogod, amelyet az országod törvényei adnak, és amelyet megállapodás nem vehet el.
-
-6. Mások által készített részek
-A Phausisban mások által készített részek is vannak, például a LibRaw fájljai, objektívadatok, kameraprofilok, programkönyvtárak és az Adobe DNG SDK. Ezek megtartják a saját licencüket. Egyedül azok a licencek döntik el, mit tehetsz ezekkel a részekkel, és ez a megállapodás nem korlátozza az általuk adott jogokat. A részek listája a CREDITS.md fájlban van, további tudnivalók a COPYRIGHT.txt fájlban és a „licences” mappában.
-
-7. Megszűnés
-Ha megszeged ezt a megállapodást, megszűnik a jogod a Phausis használatára, és törölnöd kell a programot. Ha a megállapodás egy része érvénytelen, a többi érvényben marad.
-
-Ez a megállapodás angolul és magyarul létezik. Ha eltérnek, az angol szöveg számít, kivéve, ha a téged fogyasztóként védő törvény mást mond.
+A mások által készített részek megtartják a saját licencüket. Ezeket a CREDITS.md sorolja fel, a licencek szövege a „licences” mappában van.

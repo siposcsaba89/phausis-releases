@@ -6,7 +6,7 @@ manual are in English and Hungarian.
 
 This is a **beta**: it can contain faults. Keep backups of your photos and edits.
 
-This repository has only the installers. The source code is not public yet.
+This repository has the installers. The source code is in [siposcsaba89/phausis](https://github.com/siposcsaba89/phausis).
 
 ## Download
 
@@ -48,8 +48,8 @@ This shows that the download is complete and is the file of this page.
 
 ## Licence
 
-Phausis is free to use on your own devices, also for paid photo work. You may not pass it on: send others the link to this page. The whole text is in
-[LICENCE.txt](LICENCE.txt), in Hungarian in [LICENCE.hu.txt](LICENCE.hu.txt). The parts made by others keep their own licences, which are installed with the program.
+Phausis is open source under the Apache License 2.0: you may use it for everything, change it and pass it on. The whole text is in
+[LICENCE.txt](LICENCE.txt), and [LICENCE.hu.txt](LICENCE.hu.txt) explains it in Hungarian. The name and the logo are not covered by it. The parts made by others keep their own licences, which are installed with the program.
 Three source files come from LibRaw and are under the CDDL 1.0. Their source is in the folder `licences/libraw-source` of the installed program. In the
 Android app, which is a ZIP file, it is in `assets/program/licences/libraw-source`.
 
